@@ -284,9 +284,9 @@
  <i data-lucide="siren" class="w-4 h-4"></i>
  <span>PDF Alerte CPE</span>
  </button>
- <button onclick="exportUnjustifiedAbsencesPDF()" class="inline-flex items-center gap-1.5 bg-red-700 hover:bg-red-600 text-white text-xs font-semibold px-3 py-2 rounded-xl transition soft-btn-red" title="Export PDF Motif non encore connu par feuille">
+ <button onclick="exportUnjustifiedAbsencesPDF()" class="inline-flex items-center gap-1.5 bg-red-700 hover:bg-red-600 text-white text-xs font-semibold px-3 py-2 rounded-xl transition soft-btn-red" title="Export PDF Sans motif (Motif non encore connu) par feuille">
  <i data-lucide="user-x" class="w-4 h-4"></i>
- <span>PDF Motif non connu</span>
+ <span>PDF Sans motif</span>
  </button>
  <button onclick="openSettingsModal()" class="inline-flex items-center gap-1.5 bg-indigo-800/80 hover:bg-indigo-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition border border-indigo-600/50 shadow-sm" title="Réglages Alerte CPE & Importation">
  <i data-lucide="settings" class="w-4 h-4"></i>
@@ -307,7 +307,7 @@
  <button onclick="openSettingsModal()" class="p-2 bg-indigo-800/90 active:bg-indigo-700 text-white rounded-xl border border-indigo-600/40 shadow-sm" title="Réglages Alerte CPE & Importation">
  <i data-lucide="settings" class="w-5 h-5"></i>
  </button>
- <button onclick="exportUnjustifiedAbsencesPDF()" class="p-2 bg-red-700 active:bg-red-800 text-white rounded-xl soft-btn-red" title="PDF Motif non encore connu">
+ <button onclick="exportUnjustifiedAbsencesPDF()" class="p-2 bg-red-700 active:bg-red-800 text-white rounded-xl soft-btn-red" title="PDF Sans motif">
  <i data-lucide="user-x" class="w-5 h-5"></i>
  </button>
  <button onclick="exportCpeAlertPDF()" class="p-2 bg-rose-600 active:bg-rose-700 text-white rounded-xl soft-btn-rose" title="PDF Alerte CPE">
@@ -333,7 +333,7 @@
  </button>
  <button onclick="exportUnjustifiedAbsencesPDF()" class="flex flex-col items-center gap-1 text-slate-600 active:text-red-700">
  <i data-lucide="user-x" class="w-5 h-5 text-red-700"></i>
- <span class="text-[10px] font-semibold">Motif inconnu</span>
+ <span class="text-[10px] font-semibold">Sans motif</span>
  </button>
  <button onclick="exportCpeAlertPDF()" class="flex flex-col items-center gap-1 text-slate-600 active:text-rose-600">
  <i data-lucide="siren" class="w-5 h-5 text-rose-600"></i>
@@ -374,7 +374,7 @@
 
  <button onclick="exportUnjustifiedAbsencesPDF()" class="inline-flex items-center gap-1.5 bg-red-700 hover:bg-red-800 text-white text-xs font-semibold px-3.5 py-2.5 rounded-2xl transition soft-btn-red">
  <i data-lucide="user-x" class="w-4 h-4"></i>
- <span>PDF Motif non connu</span>
+ <span>PDF Sans motif</span>
  </button>
 
  <button onclick="exportCpeAlertPDF()" class="inline-flex items-center gap-1.5 bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold px-3.5 py-2.5 rounded-2xl transition soft-btn-rose">
@@ -463,9 +463,9 @@
  </button>
 
  <div class="flex items-center gap-2">
- <button onclick="exportSingleStudentUnjustifiedAbsencesPDF()" class="inline-flex items-center gap-1.5 bg-red-700 hover:bg-red-800 text-white font-semibold px-3.5 py-2 rounded-2xl soft-btn-red transition text-xs sm:text-sm" title="Exporter uniquement les absences « Motif non encore connu » de cet élève">
+ <button onclick="exportSingleStudentUnjustifiedAbsencesPDF()" class="inline-flex items-center gap-1.5 bg-red-700 hover:bg-red-800 text-white font-semibold px-3.5 py-2 rounded-2xl soft-btn-red transition text-xs sm:text-sm" title="Exporter uniquement les absences sans motif (Motif non encore connu) de cet élève">
  <i data-lucide="user-x" class="w-4 h-4"></i>
- <span class="hidden sm:inline">PDF Motif</span> non connu
+ <span class="hidden sm:inline">PDF</span> Sans motif
  </button>
  <button onclick="exportStudentPDF()" class="inline-flex items-center gap-1.5 bg-rose-600 active:bg-rose-700 text-white font-semibold px-3.5 py-2 rounded-2xl soft-btn-rose transition text-xs sm:text-sm">
  <i data-lucide="file-text" class="w-4 h-4"></i>
@@ -602,7 +602,7 @@
  </div>
 
  <div class="soft-stat-box p-3.5 rounded-2xl text-center">
- <div class="text-xs text-slate-500 font-semibold">Motif non encore connu</div>
+ <div class="text-xs text-slate-500 font-semibold">Sans motif</div>
  <div class="text-xl sm:text-2xl font-extrabold text-red-700 my-0.5" id="countAbsInjustifiees">0</div>
  </div>
  </div>
@@ -616,7 +616,7 @@
  </h3>
  <button id="btnFilterUnjustified" onclick="toggleUnjustifiedFilter()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-700 border border-slate-200 soft-pill transition no-print shrink-0">
  <i data-lucide="filter" class="w-3.5 h-3.5"></i>
- <span>Motif non encore connu seulement</span>
+ <span>Sans motif seulement</span>
  </button>
  </div>
 
@@ -638,7 +638,7 @@
  Exclusions de cours
  </button>
  <button onclick="setHistoryTab('abs_injustifiee')" id="hist-tab-abs_injustifiee" class="hist-tab shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition text-slate-600 hover:bg-slate-200/70">
- Motif non encore connu
+ Sans motif
  </button>
  </div>
 
@@ -649,7 +649,7 @@
  <th class="py-2.5 px-4">Date & Heure</th>
  <th class="py-2.5 px-4">Événement / Punition</th>
  <th class="py-2.5 px-4">Statut / Détail</th>
- <th class="py-2.5 px-4">Motif / Commentaire</th>
+ <th class="py-2.5 px-4">Motif / Commentaire (Détail importation)</th>
  <th class="py-2.5 px-4 text-right no-print">Action</th>
  </tr>
  </thead>
@@ -708,7 +708,7 @@
 
  <button onclick="exportUnjustifiedAbsencesPDF()" class="inline-flex items-center justify-center gap-1.5 bg-red-700 hover:bg-red-800 text-white font-semibold px-3.5 py-2 rounded-2xl soft-btn-red transition text-xs sm:text-sm">
  <i data-lucide="user-x" class="w-4 h-4"></i>
- <span>PDF Motif inconnu</span>
+ <span>PDF Sans motif</span>
  </button>
 
  <button onclick="exportCpeAlertPDF()" class="inline-flex items-center justify-center gap-1.5 bg-rose-600 hover:bg-rose-700 text-white font-semibold px-3.5 py-2 rounded-2xl soft-btn-rose transition text-xs sm:text-sm">
@@ -757,7 +757,7 @@
  </button>
  <button onclick="switchRecapTab('abs_injustifiee')" id="tab-abs_injustifiee" class="recap-tab shrink-0 px-3.5 py-2 rounded-2xl text-xs font-semibold flex items-center gap-1.5 transition text-slate-600 hover:bg-slate-100">
  <i data-lucide="shield-alert" class="w-4 h-4"></i>
- <span>Motif non encore connu</span>
+ <span>Sans motif</span>
  <span id="badge-abs_injustifiee" class="bg-slate-200 text-slate-700 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
  </button>
  <button onclick="switchRecapTab('carnet')" id="tab-carnet" class="recap-tab shrink-0 px-3.5 py-2 rounded-2xl text-xs font-semibold flex items-center gap-1.5 transition text-slate-600 hover:bg-slate-100">
@@ -848,7 +848,7 @@
  <div class="flex items-baseline gap-2 mt-1">
  <span id="bilanKpiTotalAbs" class="text-3xl font-extrabold text-slate-900">0</span>
  <span id="bilanKpiInjustPctBadge" class="text-xs font-semibold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-full border border-rose-100">
- 0% injust.
+ 0% sans motif
  </span>
  </div>
  </div>
@@ -858,8 +858,8 @@
  </div>
  <div class="mt-4">
  <div class="flex justify-between text-xs text-slate-600 mb-1">
- <span>Injustifiées : <strong id="bilanKpiInjustCount" class="text-rose-600">0</strong></span>
- <span>Justifiées : <strong id="bilanKpiJustCount" class="text-emerald-600">0</strong></span>
+ <span>Sans motif : <strong id="bilanKpiInjustCount" class="text-rose-600">0</strong></span>
+ <span>Autres : <strong id="bilanKpiJustCount" class="text-emerald-600">0</strong></span>
  </div>
  <div class="w-full h-2.5 soft-inset rounded-full overflow-hidden flex">
  <div id="bilanKpiInjustBar" class="bg-rose-500 h-full transition-all duration-500" style="width: 0%"></div>
@@ -1008,8 +1008,8 @@
  <div class="flex items-center justify-between mb-4">
  <h4 class="font-bold text-slate-800 text-base">Top 6 — Volume d'Absences</h4>
  <div class="flex items-center gap-3 text-xs">
- <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Injustifiées</span>
- <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> Justifiées</span>
+ <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Sans motif</span>
+ <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> Autres</span>
  </div>
  </div>
  <div class="space-y-3.5" id="bilanTopStudentsChart"></div>
@@ -1052,7 +1052,7 @@
  <label for="bilanSortSelect" class="text-xs font-medium text-slate-500 whitespace-nowrap">Trier par :</label>
  <select id="bilanSortSelect" onchange="handleBilanSort()" class="w-full md:w-auto py-2.5 px-3.5 bg-white border border-slate-200/80 rounded-2xl text-sm font-medium text-slate-700 soft-pill focus:outline-none focus:ring-2 focus:ring-teal-500">
  <option value="abs_desc">Absences (Décroissant)</option>
- <option value="injust_desc">Abs. Injustifiées (Décroissant)</option>
+ <option value="injust_desc">Sans motif (Décroissant)</option>
  <option value="colles_desc">Heures de colle (Décroissant)</option>
  <option value="alpha_asc">Ordre Alphabétique (A-Z)</option>
  </select>
@@ -1143,11 +1143,11 @@
  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 soft-inset p-3.5 rounded-2xl">
  <div>
  <label class="block text-[11px] font-bold text-slate-700 mb-1">
- Absences injustifiées
+ Sans motif (Motif non encore connu)
  </label>
  <div class="relative">
  <input type="number" id="settingCpeThresholdAbsInjustifiees" min="0" max="100" class="w-full p-2 bg-white border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 outline-none focus:ring-2 focus:ring-indigo-500 shadow-2xs">
- <span class="absolute right-2.5 top-2 text-[10px] text-slate-400">abs. inj.</span>
+ <span class="absolute right-2.5 top-2 text-[10px] text-slate-400">sans motif</span>
  </div>
  </div>
 
@@ -1377,7 +1377,7 @@
  <option value="summary">Synthèse globale par élève (Compteurs & Badges)</option>
  <option value="details">Historique détaillé des événements</option>
  <option value="both">Les deux (Synthèse + Historique)</option>
- <option value="unjustified">Motif non encore connu (1 feuille par élève)</option>
+ <option value="unjustified">Sans motif « Motif non encore connu » (1 feuille par élève)</option>
  </select>
  </div>
 
@@ -1416,10 +1416,10 @@
  </div>
 
  <div id="justifiedField" class="hidden">
- <label class="block text-xs font-semibold text-slate-600 mb-1">Motif Justifié ?</label>
+ <label class="block text-xs font-semibold text-slate-600 mb-1">Situation réglée ?</label>
  <select id="eventJustifiedInput" class="w-full p-2.5 soft-inset rounded-2xl text-xs sm:text-sm outline-none focus:ring-2 focus:ring-indigo-500">
- <option value="Non">Non (Non justifié)</option>
- <option value="Oui">Oui (Justifié)</option>
+ <option value="Non">Non (Non réglée)</option>
+ <option value="Oui">Oui (Réglée)</option>
  </select>
  </div>
 
@@ -1429,9 +1429,9 @@
  </div>
 
  <div id="pronotePunitionTypeField" class="hidden">
- <label class="block text-xs font-semibold text-slate-600 mb-1">Type d'absence / Punition</label>
+ <label class="block text-xs font-semibold text-slate-600 mb-1">Type d'absence sans motif / Punition</label>
  <select id="eventPronoteTypeInput" class="w-full p-2.5 soft-inset rounded-2xl text-xs sm:text-sm outline-none focus:ring-2 focus:ring-indigo-500">
- <option value="Motif non encore connu">Motif non encore connu</option>
+ <option value="Sans motif">Sans motif</option>
  <option value="Retenue">Retenue / Colle</option>
  <option value="Exclusion de cours">Exclusion de cours</option>
  <option value="emploi du temps bloqué">emploi du temps bloqué</option>
@@ -2220,29 +2220,21 @@
  return /^3([\s\-._]?(ème|eme|e|[a-z0-9]|\b))/i.test(c);
  }
 
- function isEventMotifNonEncoreConnu(e) {
+ function isSansMotifEvent(e) {
  if (!e) return false;
- const isAbs = e.type === 'absence' || e.type === 'abs_injustifiee' || (e.pronoteType && e.pronoteType.toLowerCase().includes('absence injustifiée'));
- const hasOui = /\boui\b/i.test(e.motif || '');
- const isJust = e.justified === 'Oui' || hasOui;
- if (!isAbs || isJust) return false;
- const normalizedMotif = String(e.motif || '').toLowerCase().replace(/\s+/g, ' ').trim();
+ if (e.justified === 'Oui') return false;
+ const normalizedMotif = String(`${e.motif || ''} ${e.importDetails || ''}`).toLowerCase().replace(/\s+/g, ' ').trim();
  return normalizedMotif.includes('motif non encore connu');
  }
 
  function countUnjustifiedAbsences(student) {
  if (!student || !student.events) return 0;
- return student.events.filter(e => {
- const isAbs = e.type === 'absence' || e.type === 'abs_injustifiee' || (e.pronoteType && e.pronoteType.toLowerCase().includes('absence injustifiée'));
- const hasOui = /\boui\b/i.test(e.motif || '');
- const isJust = e.justified === 'Oui' || hasOui;
- return isAbs && !isJust;
- }).length;
+ return student.events.filter(isSansMotifEvent).length;
  }
 
  function getUnjustifiedUnknownReasonAbsences(student) {
  if (!student || !student.events) return [];
- return student.events.filter(isEventMotifNonEncoreConnu);
+ return student.events.filter(isSansMotifEvent);
  }
 
  function getExceededThresholdsInfo(student) {
@@ -2253,13 +2245,13 @@
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const absInjustifiees = countUnjustifiedAbsences(student);
+ const sansMotifCount = countUnjustifiedAbsences(student);
 
  const reasons = [];
 
  const tAbsInj = parseInt(appSettings.cpeThresholdAbsInjustifiees ?? appSettings.cpeThreshold, 10);
- if (tAbsInj > 0 && absInjustifiees >= tAbsInj) {
- reasons.push(`${absInjustifiees} abs. injustifiée(s) (seuil: ${tAbsInj})`);
+ if (tAbsInj > 0 && sansMotifCount >= tAbsInj) {
+ reasons.push(`${sansMotifCount} sans motif (seuil: ${tAbsInj})`);
  }
 
  const tRetards = parseInt(appSettings.cpeThresholdRetards, 10);
@@ -2993,7 +2985,7 @@
  if (!student) return;
 
  const ev = (student.events || []).find(e => e.id === eventId);
- if (ev && (ev.type === 'absence' || ev.type === 'retard')) {
+ if (ev && (ev.type === 'absence' || ev.type === 'retard' || ev.type === 'abs_injustifiee')) {
  ev.justified = (ev.justified === 'Oui') ? 'Non' : 'Oui';
  saveStorage();
  renderHistoryTable(student);
@@ -3056,13 +3048,13 @@
  if (currentHistoryFilter === 'retenue') return e.type === 'retenue' || motifStatut === 'Retenue';
  if (currentHistoryFilter === 'emploi_bloque') return e.type === 'emploi_bloque' || motifStatut === 'emploi du temps bloqué';
  if (currentHistoryFilter === 'exclusion') return e.type === 'exclusion' || motifStatut === 'Exclusion de cours';
- if (currentHistoryFilter === 'abs_injustifiee') return isEventMotifNonEncoreConnu(e);
+ if (currentHistoryFilter === 'abs_injustifiee') return isSansMotifEvent(e);
  return true;
  });
  }
 
  if (showOnlyUnjustifiedAbsences) {
- events = events.filter(isEventMotifNonEncoreConnu);
+ events = events.filter(isSansMotifEvent);
  }
 
  if (events.length === 0) {
@@ -3083,15 +3075,14 @@
  else if (ev.type === 'emploi_bloque') { badgeClass = "bg-amber-100 text-amber-900"; typeLabel = "EMPLOI DU TEMPS BLOQUÉ"; }
  else if (ev.type === 'exclusion') { badgeClass = "bg-rose-100 text-rose-900"; typeLabel = "EXCLUSION DE COURS"; }
  else if (ev.type === 'observation') { badgeClass = "bg-blue-100 text-blue-800"; typeLabel = ev.pronoteType ? ev.pronoteType.toUpperCase() : "OBSERVATION"; }
- else if (ev.type === 'abs_injustifiee' || (ev.pronoteType && ev.pronoteType.toLowerCase().includes('absence injustifiée'))) { badgeClass = "bg-red-100 text-red-800 font-bold"; typeLabel = "MOTIF NON ENCORE CONNU"; }
+ else if (ev.type === 'abs_injustifiee' || (ev.pronoteType && ev.pronoteType.toLowerCase().includes('absence injustifiée'))) { badgeClass = "bg-red-100 text-red-800 font-bold"; typeLabel = "SANS MOTIF"; }
  else if (ev.type === 'carnet') { badgeClass = "bg-slate-200 text-slate-800"; typeLabel = "OUBLI CARNET"; }
 
  const safeEvId = sanitize(ev.id);
  const motifStatut = getStatutDetailFromMotif(ev.motif);
  let detailText = "--";
 
- const hasOuiInMotif = /\boui\b/i.test(ev.motif || '');
- const isJustifiedEvent = ev.justified === 'Oui' || hasOuiInMotif;
+ const isRegleeEvent = ev.justified === 'Oui';
 
  if (ev.type === 'retenue' || motifStatut === 'Retenue') {
  const hours = getRetenueHours(ev);
@@ -3104,16 +3095,14 @@
  else if (motifStatut === 'Observations') badgeColor = "bg-blue-100 text-blue-800 border-blue-300 font-semibold";
 
  detailText = `<span class="inline-block text-xs px-2.5 py-0.5 rounded-full border ${badgeColor}">${sanitize(motifStatut)}</span>`;
- } else if (ev.type === 'absence' || ev.type === 'retard') {
+ } else if (ev.type === 'absence' || ev.type === 'retard' || ev.type === 'abs_injustifiee') {
  detailText = `
- <button onclick="toggleAbsenceJustified('${safeEvId}')" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border soft-pill transition ${isJustifiedEvent ? 'bg-emerald-50 text-emerald-700 border-emerald-300' : 'bg-rose-50 text-rose-700 border-rose-300'}">
- <span class="w-1.5 h-1.5 rounded-full ${isJustifiedEvent ? 'bg-emerald-500' : 'bg-rose-500'}"></span>
- <span>${isJustifiedEvent ? 'Justifié' : 'Non Justifié'}</span>
+ <button onclick="toggleAbsenceJustified('${safeEvId}')" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border soft-pill transition ${isRegleeEvent ? 'bg-emerald-50 text-emerald-700 border-emerald-300' : 'bg-rose-50 text-rose-700 border-rose-300'}">
+ <span class="w-1.5 h-1.5 rounded-full ${isRegleeEvent ? 'bg-emerald-500' : 'bg-rose-500'}"></span>
+ <span>${isRegleeEvent ? 'Réglée' : 'Non réglée'}</span>
  <i data-lucide="refresh-cw" class="w-3 h-3 ml-0.5 opacity-60"></i>
  </button>
  `;
- } else if (ev.type === 'abs_injustifiee' && ev.pronoteType) {
- detailText = `<span class="font-semibold text-xs text-red-700">${sanitize(ev.pronoteType)}</span>`;
  } else if (ev.type === 'emploi_bloque') {
  detailText = `<span class="font-semibold text-xs text-amber-800">emploi du temps bloqué</span>`;
  } else if (ev.type === 'exclusion') {
@@ -3128,14 +3117,37 @@
  ? parsedDate.toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
  : sanitize(ev.date || '--');
 
- const safeMotif = sanitize(ev.motif || '-');
+ const rawMotif = String(ev.motif || '-').trim();
+ const rawImportDetails = String(ev.importDetails || '').trim();
+ const safeMotif = sanitize(rawMotif);
+ const safeImportDetails = sanitize(rawImportDetails);
+
+ let motifColumnHtml = `<div class="font-medium text-slate-700">${safeMotif}</div>`;
+ if (rawImportDetails && rawImportDetails !== rawMotif) {
+ motifColumnHtml = `
+ <div class="space-y-1.5">
+ <div class="font-semibold text-slate-800">${safeMotif}</div>
+ <div class="text-[11px] text-slate-600 bg-slate-100/90 border border-slate-200/80 rounded-xl px-2.5 py-1.5 leading-relaxed break-words">
+ <span class="font-bold text-indigo-700 uppercase text-[9px] tracking-wider block mb-0.5">Détail importation PRONOTE :</span>
+ ${safeImportDetails}
+ </div>
+ </div>
+ `;
+ } else if (rawImportDetails) {
+ motifColumnHtml = `
+ <div class="text-xs text-slate-700 bg-slate-50 border border-slate-200/70 rounded-xl px-2.5 py-1.5 leading-relaxed break-words">
+ <span class="font-bold text-indigo-700 uppercase text-[9px] tracking-wider block mb-0.5">Détail importation PRONOTE :</span>
+ ${safeImportDetails}
+ </div>
+ `;
+ }
 
  tr.innerHTML = `
- <td class="py-2.5 px-4 font-mono text-[11px] text-slate-600">${sanitize(formattedDate)}</td>
- <td class="py-2.5 px-4"><span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${badgeClass}">${sanitize(typeLabel)}</span></td>
- <td class="py-2.5 px-4 text-xs">${detailText}</td>
- <td class="py-2.5 px-4 text-xs text-slate-600">${safeMotif}</td>
- <td class="py-2.5 px-4 text-right no-print">
+ <td class="py-2.5 px-4 font-mono text-[11px] text-slate-600 align-top">${sanitize(formattedDate)}</td>
+ <td class="py-2.5 px-4 align-top"><span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${badgeClass}">${sanitize(typeLabel)}</span></td>
+ <td class="py-2.5 px-4 text-xs align-top">${detailText}</td>
+ <td class="py-2.5 px-4 text-xs text-slate-600 align-top max-w-md">${motifColumnHtml}</td>
+ <td class="py-2.5 px-4 text-right no-print align-top">
  <button onclick="deleteEvent('${safeEvId}')" class="text-rose-600 hover:text-rose-800 p-1.5 rounded-lg hover:bg-rose-50 transition">
  <i data-lucide="trash-2" class="w-4 h-4"></i>
  </button>
@@ -3193,7 +3205,7 @@
  container.innerHTML = '';
 
  const matchesCat = (e) => {
- if (cat === 'abs_injustifiee') return isEventMotifNonEncoreConnu(e);
+ if (cat === 'abs_injustifiee') return isSansMotifEvent(e);
  if (e.type === cat) return true;
  const motifStatut = getStatutDetailFromMotif(e.motif);
  if (cat === 'emploi_bloque' && motifStatut === 'emploi du temps bloqué') return true;
@@ -3235,11 +3247,11 @@
  const parsed = new Date(dateStr);
  const formattedDate = !isNaN(parsed.getTime()) ? parsed.toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit' }) : '--';
  
- let detail = sanitize(e.motif || '');
+ let detail = sanitize(e.importDetails || e.motif || '');
  if (e.pronoteType) detail = `[${sanitize(e.pronoteType)}] ${detail}`;
  
- const isJust = e.justified === 'Oui' || /\boui\b/i.test(e.motif || '');
- if (e.type === 'absence' || e.type === 'retard') detail += ` (${isJust ? 'Justifié' : 'Non justifié'})`;
+ const isReglee = e.justified === 'Oui';
+ if (e.type === 'absence' || e.type === 'retard' || e.type === 'abs_injustifiee') detail += ` (${isReglee ? 'Réglée' : 'Non réglée'})`;
  
  if (e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue') {
  const hours = getRetenueHours(e);
@@ -3346,7 +3358,7 @@
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusions = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const motifNonConnuCount = getUnjustifiedUnknownReasonAbsences(student).length;
+ const sansMotifCount = countUnjustifiedAbsences(student);
 
  const isAlerteCpe = !!student.alerteCPE;
  const isDocNonRendu = !!student.docNonRendu;
@@ -3435,8 +3447,8 @@
  <span class="font-extrabold text-rose-700 text-sm">${exclusions}</span>
  </div>
  <div class="soft-stat-box-alert p-2 rounded-2xl">
- <span class="block text-[10px] text-red-800 font-semibold">Motif inconnu</span>
- <span class="font-extrabold text-red-700 text-sm">${motifNonConnuCount}</span>
+ <span class="block text-[10px] text-red-800 font-semibold">Sans motif</span>
+ <span class="font-extrabold text-red-700 text-sm">${sansMotifCount}</span>
  </div>
  </div>
  </div>
@@ -3551,7 +3563,7 @@
  const totalSanctions = totalExcl + totalEdt;
 
  document.getElementById('bilanKpiTotalAbs').textContent = totalAbs;
- document.getElementById('bilanKpiInjustPctBadge').textContent = `${injustPct}% injust.`;
+ document.getElementById('bilanKpiInjustPctBadge').textContent = `${injustPct}% sans motif`;
  document.getElementById('bilanKpiInjustCount').textContent = totalInjust;
  document.getElementById('bilanKpiJustCount').textContent = totalJust;
  document.getElementById('bilanKpiInjustBar').style.width = `${injustPct}%`;
@@ -3615,7 +3627,7 @@
  const exNames = zeroAbs.slice(0, 4).map(s => `<strong>${sanitize(s.name)}</strong>`).join(', ');
  posTextEl.innerHTML = `<strong>${noCpeCount} élève${noCpeCount > 1 ? 's' : ''}</strong> sans alerte CPE. <strong>${zeroAbs.length} élève${zeroAbs.length > 1 ? 's' : ''}</strong> affichent un bilan totalement vierge (0 absence, 0 incident), dont ${exNames}${zeroAbs.length > 4 ? '...' : ''}.`;
  } else {
- posTextEl.innerHTML = `<strong>${noCpeCount} élève${noCpeCount > 1 ? 's' : ''}</strong> n'ont aucune alerte CPE, et <strong>${exemplaires.length}</strong> ne comptent aucune absence injustifiée ni sanction.`;
+ posTextEl.innerHTML = `<strong>${noCpeCount} élève${noCpeCount > 1 ? 's' : ''}</strong> n'ont aucune alerte CPE, et <strong>${exemplaires.length}</strong> ne comptent aucune absence sans motif ni sanction.`;
  }
 
  document.getElementById('bilanCountAll').textContent = totalStudentsCount;
@@ -3642,7 +3654,7 @@
 
  const counters = [
  { label: "Absences totales", value: totals.totalAbs, color: "bg-rose-500", text: `${totals.totalAbs}` },
- { label: "Absences injustifiées", value: totals.totalInjust, color: "bg-rose-400", text: `${totals.totalInjust}` },
+ { label: "Sans motif", value: totals.totalInjust, color: "bg-rose-400", text: `${totals.totalInjust}` },
  { label: "Heures de retenue", value: totals.totalColles, color: "bg-indigo-500", text: formattedColles },
  { label: "Retards", value: totals.totalRetards, color: "bg-slate-600", text: `${totals.totalRetards}` },
  { label: "Exclusions de cours", value: totals.totalExcl, color: "bg-purple-600", text: `${totals.totalExcl}` },
@@ -3685,7 +3697,7 @@
  <span class="text-[10px] px-1.5 py-0.2 bg-slate-100 text-slate-600 rounded font-semibold">${sanitize(s.classe)}</span>
  ${s.alerteCPE ? `<span class="text-[10px] px-1.5 py-0.2 bg-amber-100 text-amber-800 rounded font-medium">CPE</span>` : ''}
  </div>
- <span class="font-bold text-slate-900 shrink-0">${s.abs} <span class="text-xs font-normal text-slate-400">(${s.absInjust} inj.)</span></span>
+ <span class="font-bold text-slate-900 shrink-0">${s.abs} <span class="text-xs font-normal text-slate-400">(${s.absInjust} sans motif)</span></span>
  </div>
  <div class="w-full h-2.5 soft-inset rounded-full overflow-hidden flex">
  <div class="bg-rose-500 h-full transition-all duration-700" style="width: ${injustPct}%"></div>
@@ -3790,9 +3802,9 @@
  <span class="text-sm sm:text-base font-extrabold ${s.abs > 10 ? 'text-rose-600' : 'text-slate-800'}">${s.abs}</span>
  </div>
  
- <!-- Injustifiées -->
+ <!-- Sans motif -->
  <div class="${s.absInjust > 0 ? 'soft-stat-box-alert' : 'soft-stat-box'} rounded-2xl p-2 text-center">
- <span class="block text-[10px] uppercase font-semibold ${s.absInjust > 0 ? 'text-rose-500' : 'text-slate-400'}">Injust.</span>
+ <span class="block text-[10px] uppercase font-semibold ${s.absInjust > 0 ? 'text-rose-500' : 'text-slate-400'}">Sans motif</span>
  <span class="text-sm sm:text-base font-extrabold ${s.absInjust > 0 ? 'text-rose-700' : 'text-slate-400'}">${s.absInjust}</span>
  </div>
 
@@ -3838,290 +3850,344 @@
  const rawScope = selectedClass === 'ALL'
  ? students
  : students.filter(s => s.classe === selectedClass);
-
  const mappedStudents = rawScope.map(computeBilanMetricsForStudent);
- const totalStudentsCount = mappedStudents.length;
 
- const totalAbs = mappedStudents.reduce((acc, s) => acc + s.abs, 0);
- const totalInjust = mappedStudents.reduce((acc, s) => acc + s.absInjust, 0);
- const totalJust = mappedStudents.reduce((acc, s) => acc + s.absJust, 0);
- const injustPct = totalAbs > 0 ? ((totalInjust / totalAbs) * 100).toFixed(1) : '0.0';
- const cpeStudents = mappedStudents.filter(s => s.alerteCPE);
- const cpePct = totalStudentsCount > 0 ? Math.round((cpeStudents.length / totalStudentsCount) * 100) : 0;
- const totalColles = mappedStudents.reduce((acc, s) => acc + s.colles, 0);
- const collesStudentsCount = mappedStudents.filter(s => s.colles > 0).length;
- const formattedTotalColles = Number.isInteger(totalColles) ? `${totalColles}h` : `${totalColles.toFixed(1)}h`;
- const totalRetards = mappedStudents.reduce((acc, s) => acc + s.retards, 0);
- const totalExcl = mappedStudents.reduce((acc, s) => acc + s.excl, 0);
- const totalEdt = mappedStudents.reduce((acc, s) => acc + s.edtBlq, 0);
- const totalSanctions = totalExcl + totalEdt;
+ const studentsDataJson = JSON.stringify(mappedStudents).replace(/<\//g, '<\\/');
 
- const absAnalysisHtml = document.getElementById('bilanAnalysisAbsText').innerHTML;
- const discAnalysisHtml = document.getElementById('bilanAnalysisDiscText').innerHTML;
- const posAnalysisHtml = document.getElementById('bilanAnalysisPosText').innerHTML;
- const countersChartHtml = document.getElementById('bilanCountersChart').innerHTML;
- const topStudentsChartHtml = document.getElementById('bilanTopStudentsChart').innerHTML;
-
- const sortedAll = [...mappedStudents].sort((a, b) => b.abs - a.abs || b.absInjust - a.absInjust || a.name.localeCompare(b.name));
-
- const tableRowsHtml = sortedAll.map(s => {
- const isExemplaire = !s.alerteCPE && s.absInjust === 0 && s.colles === 0 && s.excl === 0 && s.edtBlq === 0;
- const formattedColles = Number.isInteger(s.colles) ? `${s.colles}h` : `${s.colles.toFixed(1)}h`;
- const rowBg = s.alerteCPE ? 'background-color:#fffbeb;' : (isExemplaire ? 'background-color:#f0fdf4;' : '');
- return `
- <tr style="${rowBg} border-bottom:1px solid #e2e8f0;">
- <td style="padding:10px 12px; font-weight:700; color:#0f172a;">
- ${sanitize(s.name)}
- ${s.alerteCPE ? '<span style="display:inline-block; margin-left:6px; padding:2px 6px; font-size:10px; font-weight:700; background:#fef3c7; color:#92400e; border:1px solid #fde68a; border-radius:4px;">ALERTE CPE</span>' : ''}
- ${isExemplaire ? '<span style="display:inline-block; margin-left:6px; padding:2px 6px; font-size:10px; font-weight:700; background:#d1fae5; color:#065f46; border-radius:4px;">EXEMPLAIRE</span>' : ''}
- </td>
- <td style="padding:10px 12px; font-weight:600; color:#334155;">${sanitize(s.classe)}</td>
- <td style="padding:10px 12px; color:#475569;">${sanitize(s.regime)}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:700; color:${s.sortie === 'OUI' ? '#334155' : '#e11d48'};">${s.sortie}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:800; color:${s.abs > 10 ? '#e11d48' : '#0f172a'};">${s.abs}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:800; color:${s.absInjust > 0 ? '#be123c' : '#94a3b8'};">${s.absInjust}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:700; color:${s.colles > 0 ? '#4338ca' : '#94a3b8'};">${formattedColles}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:700; color:${s.retards > 0 ? '#1e293b' : '#94a3b8'};">${s.retards}</td>
- <td style="padding:10px 12px; text-align:center; font-weight:700; color:${(s.excl > 0 || s.edtBlq > 0) ? '#6b21a8' : '#94a3b8'};">
- ${(s.excl === 0 && s.edtBlq === 0) ? '—' : `${s.excl > 0 ? s.excl + ' Excl.' : ''} ${s.edtBlq > 0 ? s.edtBlq + ' EDT' : ''}`}
- </td>
- </tr>
- `;
- }).join('');
-
- const htmlDocument = `<!DOCTYPE html>
+ const htmlContent = `<!DOCTYPE html>
 <html lang="fr">
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Bilan Vie Scolaire - ${sanitize(classDisplayName)} (${todayStr})</title>
+ <title>Bilan Vie Scolaire — ${sanitize(classDisplayName)} (${todayStr})</title>
  <script src="https://cdn.tailwindcss.com"><\/script>
+ <script src="https://unpkg.com/lucide@latest"><\/script>
  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
  <style>
- * { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+ body { font-family: 'Inter', sans-serif; background-color: #eef1f6; color: #0f172a; }
+ .soft-card {
+ background: #ffffff;
+ box-shadow: 0 14px 30px -10px rgba(30, 41, 59, 0.09), 0 4px 12px -4px rgba(30, 41, 59, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+ border: 1px solid rgba(255, 255, 255, 0.85);
+ }
+ .soft-inset {
+ background-color: #f3f5f9;
+ box-shadow: inset 2px 2px 6px rgba(148, 163, 184, 0.26), inset -2px -2px 6px rgba(255, 255, 255, 0.92);
+ border: 1px solid rgba(203, 213, 225, 0.55);
+ }
+ .soft-stat-box {
+ background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+ box-shadow: 0 4px 10px -3px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+ border: 1px solid rgba(226, 232, 240, 0.85);
+ }
+ .soft-stat-box-alert {
+ background: linear-gradient(180deg, #fff5f5 0%, #ffe4e6 100%);
+ box-shadow: 0 4px 10px -3px rgba(225, 29, 72, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+ border: 1px solid rgba(253, 164, 175, 0.85);
+ }
+ .no-scrollbar::-webkit-scrollbar { display: none; }
+ .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
  @media print {
  .no-print { display: none !important; }
  body { background: #ffffff !important; }
- .shadow-xs, .shadow-sm { box-shadow: none !important; }
- .break-avoid { break-inside: avoid; }
+ .soft-card, .soft-stat-box, .soft-stat-box-alert { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+ .print-break-inside-avoid { break-inside: avoid; }
  }
  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased p-4 sm:p-8">
- <div class="max-w-6xl mx-auto space-y-6">
- 
- <!-- En-tête -->
- <div class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
- <div class="flex items-center gap-4">
- <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-600 to-teal-600 text-white flex items-center justify-center font-extrabold text-lg shrink-0">
- ${selectedClass === 'ALL' ? 'ALL' : sanitize(selectedClass.replace(/\s+/g, ''))}
+<body class="min-h-screen pb-12">
+ <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-3">
+ <div class="flex items-center gap-3">
+ <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 to-teal-600 text-white flex items-center justify-center font-extrabold text-sm shadow-md">
+ ${sanitize(selectedClass === 'ALL' ? 'ALL' : selectedClass.replace(/\s+/g, ''))}
  </div>
  <div>
  <div class="flex flex-wrap items-center gap-2">
- <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900">Bilan Vie Scolaire — ${sanitize(classDisplayName)}</h1>
- <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200">Données PRONOTE</span>
+ <h1 class="text-lg sm:text-xl font-bold text-slate-900">Bilan Vie Scolaire — ${sanitize(classDisplayName)}</h1>
+ <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200">
+ Données PRONOTE
+ </span>
  </div>
- <p class="text-xs sm:text-sm text-slate-500 mt-1">Exporté le ${todayStr} • Effectif analysé : ${totalStudentsCount} élève${totalStudentsCount > 1 ? 's' : ''}</p>
+ <p class="text-xs text-slate-500 mt-0.5">Arrêté au ${todayStr} • ${mappedStudents.length} élève${mappedStudents.length > 1 ? 's' : ''}</p>
  </div>
  </div>
- <button onclick="window.print()" class="no-print px-4 py-2 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 cursor-pointer">
- Imprimer / Enregistrer PDF
+ <button onclick="window.print()" class="no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 shadow-sm transition">
+ <i data-lucide="printer" class="w-4 h-4"></i>
+ <span>Imprimer / PDF</span>
  </button>
  </div>
+ </header>
 
- <!-- 1. Synthèse Globale -->
- <div>
+ <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+ <div id="exportContent"></div>
+ </main>
+
+ <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 pt-5 border-t border-slate-200 text-center text-xs text-slate-400">
+ Document généré par VieScolaire Pro • Données PRONOTE au ${todayStr}
+ </footer>
+
+ <script>
+ const STUDENTS = ${studentsDataJson};
+ let currentFilter = 'all';
+ let currentSearch = '';
+ let currentSort = 'abs_desc';
+
+ function esc(str) {
+ return String(str || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ }
+
+ function initExport() {
+ const total = STUDENTS.length;
+ const totalAbs = STUDENTS.reduce((a, s) => a + s.abs, 0);
+ const totalInjust = STUDENTS.reduce((a, s) => a + s.absInjust, 0);
+ const totalJust = STUDENTS.reduce((a, s) => a + s.absJust, 0);
+ const injustPct = totalAbs > 0 ? ((totalInjust / totalAbs) * 100).toFixed(1) : '0.0';
+ const cpeList = STUDENTS.filter(s => s.alerteCPE);
+ const cpePct = total > 0 ? Math.round((cpeList.length / total) * 100) : 0;
+ const totalColles = STUDENTS.reduce((a, s) => a + s.colles, 0);
+ const fmtColles = Number.isInteger(totalColles) ? totalColles + 'h' : totalColles.toFixed(1) + 'h';
+ const collesCount = STUDENTS.filter(s => s.colles > 0).length;
+ const totalRetards = STUDENTS.reduce((a, s) => a + s.retards, 0);
+ const totalExcl = STUDENTS.reduce((a, s) => a + s.excl, 0);
+ const totalEdt = STUDENTS.reduce((a, s) => a + s.edtBlq, 0);
+ const discList = STUDENTS.filter(s => s.colles > 0 || s.excl > 0 || s.edtBlq > 0);
+ const exemplaires = STUDENTS.filter(s => !s.alerteCPE && s.absInjust === 0 && s.colles === 0 && s.excl === 0 && s.edtBlq === 0);
+
+ const sortedAbs = [...STUDENTS].sort((a, b) => b.abs - a.abs);
+ const top6 = sortedAbs.filter(s => s.abs > 0).slice(0, 6);
+ const maxAbs = top6.length > 0 ? Math.max(top6[0].abs, 1) : 1;
+ const maxC = Math.max(totalAbs, totalColles, totalRetards, 10);
+
+ const counters = [
+ { label: "Absences totales", val: totalAbs, text: "" + totalAbs, color: "bg-rose-500" },
+ { label: "Sans motif", val: totalInjust, text: "" + totalInjust, color: "bg-rose-400" },
+ { label: "Heures de retenue", val: totalColles, text: fmtColles, color: "bg-indigo-500" },
+ { label: "Retards", val: totalRetards, text: "" + totalRetards, color: "bg-slate-600" },
+ { label: "Exclusions", val: totalExcl, text: "" + totalExcl, color: "bg-purple-600" },
+ { label: "EDT bloqués", val: totalEdt, text: "" + totalEdt, color: "bg-orange-500" }
+ ];
+
+ document.getElementById('exportContent').innerHTML = \`
+ <section>
  <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">1. Synthèse Globale</h2>
  <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
- <div class="col-span-2 lg:col-span-1 bg-white rounded-2xl p-4 border border-slate-200 shadow-xs break-avoid">
+ <div class="col-span-2 lg:col-span-1 soft-card rounded-3xl p-4 print-break-inside-avoid">
  <p class="text-xs font-medium text-slate-500">Total Absences</p>
  <div class="flex items-baseline gap-2 mt-1">
- <span class="text-3xl font-extrabold text-slate-900">${totalAbs}</span>
- <span class="text-xs font-semibold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-full border border-rose-100">${injustPct}% injust.</span>
+ <span class="text-3xl font-extrabold text-slate-900">\${totalAbs}</span>
+ <span class="text-xs font-semibold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-full">\${injustPct}% sans motif</span>
  </div>
  <div class="mt-3 text-xs text-slate-600 flex justify-between">
- <span>Injustifiées : <strong class="text-rose-600">${totalInjust}</strong></span>
- <span>Justifiées : <strong class="text-emerald-600">${totalJust}</strong></span>
+ <span>Sans motif : <strong class="text-rose-600">\${totalInjust}</strong></span>
+ <span>Autres : <strong class="text-emerald-600">\${totalJust}</strong></span>
  </div>
- <div class="w-full h-2 bg-emerald-100 rounded-full overflow-hidden mt-1">
- <div class="bg-rose-500 h-full" style="width: ${injustPct}%"></div>
+ <div class="w-full h-2 soft-inset rounded-full overflow-hidden mt-1">
+ <div class="bg-rose-500 h-full" style="width:\${injustPct}%"></div>
  </div>
  </div>
-
- <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs break-avoid">
+ <div class="soft-card rounded-3xl p-4 print-break-inside-avoid">
  <p class="text-xs font-medium text-slate-500">Alertes CPE</p>
  <div class="flex items-baseline gap-1.5 mt-1">
- <span class="text-2xl sm:text-3xl font-extrabold text-amber-600">${cpeStudents.length}</span>
- <span class="text-xs sm:text-sm font-medium text-slate-400">/ ${totalStudentsCount}</span>
+ <span class="text-2xl sm:text-3xl font-extrabold text-amber-600">\${cpeList.length}</span>
+ <span class="text-xs text-slate-400">/ \${total}</span>
  </div>
- <p class="text-xs text-slate-500 mt-3"><strong class="text-slate-700">${cpePct}%</strong> sous suivi vie scolaire</p>
+ <p class="text-xs text-slate-500 mt-3"><strong>\${cpePct}%</strong> sous suivi</p>
  </div>
-
- <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs break-avoid">
+ <div class="soft-card rounded-3xl p-4 print-break-inside-avoid">
  <p class="text-xs font-medium text-slate-500">Retenues (Colles)</p>
- <div class="mt-1">
- <span class="text-2xl sm:text-3xl font-extrabold text-indigo-600">${formattedTotalColles}</span>
+ <div class="mt-1"><span class="text-2xl sm:text-3xl font-extrabold text-indigo-600">\${fmtColles}</span></div>
+ <p class="text-xs text-slate-500 mt-3">Sur <strong>\${collesCount} élève(s)</strong></p>
  </div>
- <p class="text-xs text-slate-500 mt-3">Réparties sur <strong class="text-slate-700">${collesStudentsCount} élève${collesStudentsCount > 1 ? 's' : ''}</strong></p>
- </div>
-
- <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs break-avoid">
+ <div class="soft-card rounded-3xl p-4 print-break-inside-avoid">
  <p class="text-xs font-medium text-slate-500">Retards</p>
- <div class="mt-1">
- <span class="text-2xl sm:text-3xl font-extrabold text-slate-800">${totalRetards}</span>
+ <div class="mt-1"><span class="text-2xl sm:text-3xl font-extrabold text-slate-800">\${totalRetards}</span></div>
+ <p class="text-xs text-slate-500 mt-3">Cumul enregistrés</p>
  </div>
- <p class="text-xs text-slate-500 mt-3">Total cumulé sur la période</p>
- </div>
-
- <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs break-avoid">
+ <div class="soft-card rounded-3xl p-4 print-break-inside-avoid">
  <p class="text-xs font-medium text-slate-500">Sanctions lourdes</p>
- <div class="mt-1">
- <span class="text-2xl sm:text-3xl font-extrabold text-purple-700">${totalSanctions}</span>
- </div>
- <div class="flex items-center gap-2 text-xs mt-3">
- <span class="bg-purple-50 text-purple-700 px-1.5 py-0.5 rounded font-medium">${totalExcl} Excl.</span>
- <span class="bg-orange-50 text-orange-700 px-1.5 py-0.5 rounded font-medium">${totalEdt} EDT Blq.</span>
+ <div class="mt-1"><span class="text-2xl sm:text-3xl font-extrabold text-purple-700">\${totalExcl + totalEdt}</span></div>
+ <div class="flex gap-1.5 text-xs mt-3">
+ <span class="bg-purple-50 text-purple-700 px-1.5 py-0.5 rounded">\${totalExcl} Excl.</span>
+ <span class="bg-orange-50 text-orange-700 px-1.5 py-0.5 rounded">\${totalEdt} EDT</span>
  </div>
  </div>
  </div>
- </div>
+ </section>
 
- <!-- 2. Analyse Rapide -->
- <div>
- <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">2. Points de Vigilance & Analyse Rapide</h2>
- <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
- <div class="bg-white rounded-2xl p-5 border border-slate-200 border-l-4 border-l-rose-500 shadow-xs break-avoid">
- <h3 class="font-bold text-rose-700 text-base mb-2">Assiduité & Absences</h3>
- <p class="text-sm text-slate-600 leading-relaxed">${absAnalysisHtml}</p>
- </div>
- <div class="bg-white rounded-2xl p-5 border border-slate-200 border-l-4 border-l-amber-500 shadow-xs break-avoid">
- <h3 class="font-bold text-amber-700 text-base mb-2">Incidents Disciplinaires</h3>
- <p class="text-sm text-slate-600 leading-relaxed">${discAnalysisHtml}</p>
- </div>
- <div class="bg-white rounded-2xl p-5 border border-slate-200 border-l-4 border-l-emerald-500 shadow-xs break-avoid">
- <h3 class="font-bold text-emerald-700 text-base mb-2">Socle d'Élèves Exemplaires</h3>
- <p class="text-sm text-slate-600 leading-relaxed">${posAnalysisHtml}</p>
- </div>
- </div>
- </div>
-
- <!-- 3. Visualisation des Données -->
- <div>
- <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">3. Visualisation des Données</h2>
+ <section class="mt-6">
+ <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">2. Visualisation des Données</h2>
  <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
- <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs break-avoid">
- <h3 class="font-bold text-slate-800 text-base mb-4">Répartition des Compteurs</h3>
- <div class="space-y-4">${countersChartHtml}</div>
- </div>
- <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs break-avoid">
- <div class="flex items-center justify-between mb-4">
- <h3 class="font-bold text-slate-800 text-base">Top 6 — Volume d'Absences</h3>
- <div class="flex items-center gap-3 text-xs">
- <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span> Injustifiées</span>
- <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400 inline-block"></span> Justifiées</span>
- </div>
- </div>
- <div class="space-y-3.5">${topStudentsChartHtml}</div>
- </div>
- </div>
- </div>
-
- <!-- 4. Tableau Consolidé des Élèves -->
+ <div class="soft-card rounded-3xl p-5 print-break-inside-avoid">
+ <h3 class="font-bold text-slate-800 text-sm mb-3">Répartition des Compteurs</h3>
+ <div class="space-y-3">
+ \${counters.map(c => \`
  <div>
- <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">4. Synthèse Individuelle Complète (${totalStudentsCount} élèves)</h2>
- <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-x-auto">
- <table class="w-full text-left text-xs sm:text-sm border-collapse">
- <thead>
- <tr style="background-color:#f8fafc; border-bottom:2px solid #cbd5e1; color:#475569; font-size:11px; text-transform:uppercase;">
- <th style="padding:12px;">Élève</th>
- <th style="padding:12px;">Classe</th>
- <th style="padding:12px;">Régime</th>
- <th style="padding:12px; text-align:center;">Sortie</th>
- <th style="padding:12px; text-align:center;">Absences</th>
- <th style="padding:12px; text-align:center;">Injustifiées</th>
- <th style="padding:12px; text-align:center;">Retenues</th>
- <th style="padding:12px; text-align:center;">Retards</th>
- <th style="padding:12px; text-align:center;">Sanctions</th>
- </tr>
- </thead>
- <tbody>
- ${tableRowsHtml}
- </tbody>
- </table>
+ <div class="flex justify-between text-xs mb-1"><span>\${c.label}</span><strong>\${c.text}</strong></div>
+ <div class="w-full h-2.5 soft-inset rounded-full overflow-hidden"><div class="\${c.color} h-full" style="width:\${c.val > 0 ? Math.max((c.val/maxC)*100,4) : 0}%"></div></div>
+ </div>
+ \`).join('')}
  </div>
  </div>
+ <div class="soft-card rounded-3xl p-5 print-break-inside-avoid">
+ <h3 class="font-bold text-slate-800 text-sm mb-3">Top 6 — Volume d'Absences</h3>
+ <div class="space-y-3">
+ \${top6.length === 0 ? '<p class="text-xs text-slate-400">Aucune absence.</p>' : top6.map(s => \`
+ <div>
+ <div class="flex justify-between text-xs mb-1">
+ <span class="font-semibold">\${esc(s.name)} (\${esc(s.classe)})</span>
+ <span><strong>\${s.abs}</strong> (\${s.absInjust} sans motif)</span>
+ </div>
+ <div class="w-full h-2.5 soft-inset rounded-full overflow-hidden flex">
+ <div class="bg-rose-500 h-full" style="width:\${(s.absInjust/maxAbs)*100}%"></div>
+ <div class="bg-emerald-400 h-full" style="width:\${(s.absJust/maxAbs)*100}%"></div>
+ </div>
+ </div>
+ \`).join('')}
+ </div>
+ </div>
+ </div>
+ </section>
 
- <footer class="text-center text-xs text-slate-400 pt-2">
- Document généré par VieScolaire Pro • ${todayStr}
- </footer>
+ <section class="mt-6 space-y-3">
+ <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500">3. Détail Individuel des Élèves (<span id="visCnt">\${total}</span>/\${total})</h2>
+ <div class="soft-card p-3.5 rounded-3xl space-y-2.5 no-print">
+ <div class="flex flex-col sm:flex-row gap-2">
+ <input type="text" id="expSearch" oninput="currentSearch=this.value;renderExpList()" placeholder="Rechercher un élève..." class="flex-1 px-3.5 py-2 soft-inset rounded-2xl text-sm outline-none">
+ <select onchange="currentSort=this.value;renderExpList()" class="px-3.5 py-2 bg-white border border-slate-200 rounded-2xl text-sm">
+ <option value="abs_desc">Absences (Décroissant)</option>
+ <option value="injust_desc">Sans motif (Décroissant)</option>
+ <option value="colles_desc">Heures de colle (Décroissant)</option>
+ <option value="alpha_asc">Alphabétique (A-Z)</option>
+ </select>
  </div>
+ <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
+ <button onclick="setExpFilter('all', this)" class="exp-f-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-900 text-white">Tous (\${total})</button>
+ <button onclick="setExpFilter('cpe', this)" class="exp-f-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">Alerte CPE (\${cpeList.length})</button>
+ <button onclick="setExpFilter('discipline', this)" class="exp-f-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-800 border border-indigo-200">Discipline (\${discList.length})</button>
+ <button onclick="setExpFilter('exemplaire', this)" class="exp-f-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">Exemplaires (\${exemplaires.length})</button>
+ </div>
+ </div>
+ <div id="expList" class="space-y-3"></div>
+ </section>
+ \`;
+ renderExpList();
+ lucide.createIcons();
+ }
+
+ function setExpFilter(f, btn) {
+ currentFilter = f;
+ document.querySelectorAll('.exp-f-btn').forEach(b => b.classList.remove('ring-2', 'ring-offset-1', 'ring-slate-900'));
+ btn.classList.add('ring-2', 'ring-offset-1', 'ring-slate-900');
+ renderExpList();
+ }
+
+ function renderExpList() {
+ const list = STUDENTS.filter(s => {
+ const q = currentSearch.toLowerCase();
+ if (q && !s.name.toLowerCase().includes(q) && !s.classe.toLowerCase().includes(q)) return false;
+ if (currentFilter === 'cpe') return s.alerteCPE;
+ if (currentFilter === 'discipline') return (s.colles > 0 || s.excl > 0 || s.edtBlq > 0);
+ if (currentFilter === 'exemplaire') return (!s.alerteCPE && s.absInjust === 0 && s.colles === 0 && s.excl === 0 && s.edtBlq === 0);
+ return true;
+ }).sort((a, b) => {
+ if (currentSort === 'abs_desc') return b.abs - a.abs;
+ if (currentSort === 'injust_desc') return b.absInjust - a.absInjust;
+ if (currentSort === 'colles_desc') return b.colles - a.colles;
+ return a.name.localeCompare(b.name);
+ });
+
+ document.getElementById('visCnt').textContent = list.length;
+ document.getElementById('expList').innerHTML = list.map(s => {
+ const col = Number.isInteger(s.colles) ? s.colles + 'h' : s.colles.toFixed(1) + 'h';
+ return \`
+ <div class="soft-card rounded-3xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 print-break-inside-avoid">
+ <div>
+ <div class="flex flex-wrap items-center gap-2">
+ <strong class="text-slate-900">\${esc(s.name)}</strong>
+ <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded-full text-xs font-bold">\${esc(s.classe)}</span>
+ \${s.alerteCPE ? '<span class="px-2 py-0.5 bg-amber-100 text-amber-800 rounded-full text-xs font-semibold">CPE</span>' : ''}
+ </div>
+ <p class="text-xs text-slate-500 mt-0.5">\${esc(s.regime)} • Sortie : \${esc(s.sortie)}</p>
+ </div>
+ <div class="grid grid-cols-5 gap-2 text-center text-xs">
+ <div class="soft-stat-box p-2 rounded-2xl"><span class="block text-[10px] text-slate-400">Abs.</span><strong>\${s.abs}</strong></div>
+ <div class="\${s.absInjust > 0 ? 'soft-stat-box-alert' : 'soft-stat-box'} p-2 rounded-2xl"><span class="block text-[10px] text-rose-500">S. motif</span><strong class="text-rose-700">\${s.absInjust}</strong></div>
+ <div class="soft-stat-box p-2 rounded-2xl"><span class="block text-[10px] text-indigo-500">Colles</span><strong class="text-indigo-700">\${col}</strong></div>
+ <div class="soft-stat-box p-2 rounded-2xl"><span class="block text-[10px] text-slate-400">Retards</span><strong>\${s.retards}</strong></div>
+ <div class="soft-stat-box p-2 rounded-2xl"><span class="block text-[10px] text-purple-600">Sanct.</span><strong>\${s.excl + s.edtBlq}</strong></div>
+ </div>
+ </div>
+ \`;
+ }).join('');
+ }
+
+ initExport();
+ <\/script>
 </body>
 </html>`;
 
- shareOrDownloadFile(htmlDocument, `Bilan_Vie_Scolaire_${classLabel}_${fileDate}.html`, 'text/html;charset=utf-8');
+ shareOrDownloadFile(htmlContent, `Bilan_Vie_Scolaire_${classLabel}_${fileDate}.html`, 'text/html;charset=utf-8');
  }
 
  function handleBilanSearch() {
  const input = document.getElementById('bilanSearchInput');
- bilanSearch = input ? input.value.trim() : '';
  const clearBtn = document.getElementById('bilanClearSearch');
- if (clearBtn) {
- clearBtn.classList.toggle('hidden', bilanSearch.length === 0);
- }
+ bilanSearch = input.value.trim();
+ if (bilanSearch.length > 0) clearBtn.classList.remove('hidden');
+ else clearBtn.classList.add('hidden');
  renderBilanView();
  }
 
  function clearBilanSearch() {
- const input = document.getElementById('bilanSearchInput');
- if (input) input.value = '';
+ document.getElementById('bilanSearchInput').value = '';
  bilanSearch = '';
- const clearBtn = document.getElementById('bilanClearSearch');
- if (clearBtn) clearBtn.classList.add('hidden');
+ document.getElementById('bilanClearSearch').classList.add('hidden');
  renderBilanView();
  }
 
  function handleBilanSort() {
- const sel = document.getElementById('bilanSortSelect');
- if (sel) bilanSort = sel.value;
+ bilanSort = document.getElementById('bilanSortSelect').value;
  renderBilanView();
  }
 
- function setBilanFilter(newFilter) {
- bilanFilter = newFilter;
+ function setBilanFilter(filter) {
+ bilanFilter = filter;
  document.querySelectorAll('.bilan-filter-btn').forEach(btn => {
- const isTarget = btn.getAttribute('data-filter') === newFilter;
- btn.classList.toggle('ring-2', isTarget);
- btn.classList.toggle('ring-offset-1', isTarget);
- btn.classList.toggle('ring-slate-900', isTarget);
+ btn.classList.remove('ring-2', 'ring-offset-1', 'ring-slate-900', 'ring-amber-600', 'ring-indigo-600', 'ring-emerald-600');
+ if (btn.dataset.filter === filter) {
+ if (filter === 'all') btn.classList.add('ring-2', 'ring-offset-1', 'ring-slate-900');
+ else if (filter === 'cpe') btn.classList.add('ring-2', 'ring-offset-1', 'ring-amber-600');
+ else if (filter === 'discipline') btn.classList.add('ring-2', 'ring-offset-1', 'ring-indigo-600');
+ else if (filter === 'exemplaire') btn.classList.add('ring-2', 'ring-offset-1', 'ring-emerald-600');
+ else btn.classList.add('ring-2', 'ring-offset-1', 'ring-slate-700');
+ }
  });
  renderBilanView();
  }
 
  function resetBilanFilters() {
- bilanFilter = 'all';
- bilanSearch = '';
- bilanSort = 'abs_desc';
- const input = document.getElementById('bilanSearchInput');
- if (input) input.value = '';
- const clearBtn = document.getElementById('bilanClearSearch');
- if (clearBtn) clearBtn.classList.add('hidden');
- const sortSel = document.getElementById('bilanSortSelect');
- if (sortSel) sortSel.value = 'abs_desc';
+ clearBilanSearch();
  setBilanFilter('all');
+ document.getElementById('bilanSortSelect').value = 'abs_desc';
+ bilanSort = 'abs_desc';
+ renderBilanView();
  }
 
  // =========================================================
- // 8. NAVIGATION & VUES
+ // 8. NAVIGATION & FICHE ÉLÈVE
  // =========================================================
  function showListPage() {
  stopBadgeScanner();
  hideSearchDropdown();
- document.getElementById('pageList').classList.remove('hidden');
+ selectedStudentId = null;
+ showOnlyUnjustifiedAbsences = false;
+ updateUnjustifiedBtnStyle();
  document.getElementById('pageDetail').classList.add('hidden');
  document.getElementById('pageRecap').classList.add('hidden');
  document.getElementById('pageBilan').classList.add('hidden');
+ document.getElementById('pageList').classList.remove('hidden');
  updateMobileNavHighlight('list');
- selectedStudentId = null;
  populateClassFilter();
  filterStudents();
  window.scrollTo(0, lastScrollPosition);
@@ -4132,10 +4198,10 @@
  hideSearchDropdown();
  document.getElementById('pageList').classList.add('hidden');
  document.getElementById('pageDetail').classList.add('hidden');
- document.getElementById('pageRecap').classList.remove('hidden');
  document.getElementById('pageBilan').classList.add('hidden');
+ document.getElementById('pageRecap').classList.remove('hidden');
  updateMobileNavHighlight('recap');
- selectedStudentId = null;
+ populateClassFilter();
  updateRecapBadges();
  renderCurrentRecapView();
  window.scrollTo(0, 0);
@@ -4146,72 +4212,71 @@
  lastScrollPosition = window.scrollY || window.pageYOffset;
  }
 
+ hideSearchDropdown();
  selectedStudentId = studentId;
+ showOnlyUnjustifiedAbsences = false;
+ currentHistoryFilter = 'all';
+ updateUnjustifiedBtnStyle();
+
+ const tabs = document.querySelectorAll('.hist-tab');
+ tabs.forEach(t => {
+ t.className = "hist-tab shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition text-slate-600 hover:bg-slate-200/70";
+ });
+ const allTab = document.getElementById('hist-tab-all');
+ if (allTab) {
+ allTab.className = "hist-tab shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition bg-indigo-600 text-white soft-btn-indigo";
+ }
+
  const student = students.find(s => s.id === studentId);
  if (!student) return;
 
  updateAutoCpeAlerts();
- showOnlyUnjustifiedAbsences = false;
- currentHistoryFilter = 'all';
- updateUnjustifiedBtnStyle();
- 
- const tabs = document.querySelectorAll('.hist-tab');
- tabs.forEach(t => t.className = "hist-tab shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition text-slate-600 hover:bg-slate-200/70");
- const tabAll = document.getElementById('hist-tab-all');
- if (tabAll) tabAll.className = "hist-tab shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition bg-indigo-600 text-white soft-btn-indigo";
 
  document.getElementById('pageList').classList.add('hidden');
- document.getElementById('pageDetail').classList.remove('hidden');
  document.getElementById('pageRecap').classList.add('hidden');
  document.getElementById('pageBilan').classList.add('hidden');
+ document.getElementById('pageDetail').classList.remove('hidden');
 
  const initP = student.prenom && student.prenom.length > 0 ? student.prenom[0] : '-';
  const initN = student.nom && student.nom.length > 0 ? student.nom[0] : '-';
  document.getElementById('detailInitials').textContent = `${initP}${initN}`.toUpperCase();
  document.getElementById('detailName').textContent = `${student.nom ? student.nom.toUpperCase() : ''} ${student.prenom}`;
  
- const detailClassBadge = document.getElementById('detailClass');
- detailClassBadge.textContent = student.classe;
- detailClassBadge.className = `text-xs px-2.5 py-0.5 rounded-full font-bold border ${getClassBadgeColorClass(student.classe)}`;
-
+ const detailClassEl = document.getElementById('detailClass');
+ detailClassEl.textContent = student.classe;
+ detailClassEl.className = `text-xs px-2.5 py-0.5 rounded-full font-bold border ${getClassBadgeColorClass(student.classe)}`;
+ 
  document.getElementById('detailRegime').textContent = student.regime;
  document.getElementById('detailProf').textContent = student.profPrincipal || 'Non renseigné';
 
  const exitBadge = document.getElementById('detailExitBadge');
- if (student.autorisationSortie === 'Non') {
- exitBadge.textContent = "INTERDICTION DE SORTIE";
- exitBadge.className = "text-xs px-2.5 py-0.5 rounded-full border bg-red-600 text-white font-bold border-red-500 animate-pulse shadow-sm";
+ if (student.autorisationSortie === 'Oui') {
+ exitBadge.textContent = "Autorisation sortie : OUI";
+ exitBadge.className = "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-xs px-2.5 py-0.5 rounded-full font-medium";
  } else {
- exitBadge.textContent = "Autorisation sortie: OUI";
- exitBadge.className = "text-xs px-2.5 py-0.5 rounded-full border bg-emerald-500/20 text-emerald-300 border-emerald-400/40";
+ exitBadge.textContent = "Autorisation sortie : NON (Interdit)";
+ exitBadge.className = "bg-rose-500/30 text-rose-200 border border-rose-400/40 text-xs px-2.5 py-0.5 rounded-full font-semibold";
+ }
+
+ const detailIndicator = document.getElementById('detailCanteenIndicator');
+ const detailQRBox = document.getElementById('detailCanteenQRBox');
+ const badgeInput = document.getElementById('canteenBadgeInput');
+
+ if (student.regime === 'Demi-pensionnaire') {
+ detailIndicator.classList.remove('hidden');
+ detailIndicator.classList.add('flex');
+ detailQRBox.classList.remove('hidden');
+ detailQRBox.classList.add('flex');
+ badgeInput.value = student.badgeCantine || '';
+ generateCanteenQR(student);
+ } else {
+ detailIndicator.classList.add('hidden');
+ detailIndicator.classList.remove('flex');
+ detailQRBox.classList.add('hidden');
+ detailQRBox.classList.remove('flex');
  }
 
  updateDetailCardBadgesAndToggles(student);
-
- const qrBox = document.getElementById('detailCanteenQRBox');
- const qrCanvas = document.getElementById('qrcodeCanvas');
- const canteenInd = document.getElementById('detailCanteenIndicator');
- const badgeInput = document.getElementById('canteenBadgeInput');
-
- stopBadgeScanner();
-
- if (student.regime === 'Demi-pensionnaire') {
- canteenInd.classList.remove('hidden');
- canteenInd.classList.add('flex');
- qrBox.classList.remove('hidden');
- qrBox.classList.add('flex');
- 
- const badgeCode = student.badgeCantine || `CANTINE_${student.id.slice(0,8).toUpperCase()}`;
- badgeInput.value = badgeCode;
- generateCanteenQRCode(badgeCode);
- } else {
- canteenInd.classList.add('hidden');
- canteenInd.classList.remove('flex');
- qrBox.classList.add('hidden');
- qrBox.classList.remove('flex');
- qrCanvas.innerHTML = '';
- }
-
  updateCounters(student);
  renderHistoryTable(student);
  renderStudentSchedulePanel(student);
@@ -4220,58 +4285,77 @@
  }
 
  function updateDetailCardBadgesAndToggles(student) {
- const cpeBadge = document.getElementById('detailCpeBadge');
- const docBadge = document.getElementById('detailDocBadge');
- const cpeBtn = document.getElementById('detailToggleCpeBtn');
- const cpeDot = document.getElementById('detailToggleCpeDot');
- const cpeLabel = document.getElementById('detailCpeStatusLabel');
- const docBtn = document.getElementById('detailToggleDocBtn');
- const docDot = document.getElementById('detailToggleDocDot');
- const docLabel = document.getElementById('detailDocStatusLabel');
+ const isAlerteCpe = !!student.alerteCPE;
+ const isDocNonRendu = !!student.docNonRendu;
 
- const thresholdBox = document.getElementById('detailThresholdBox');
- const thresholdText = document.getElementById('detailThresholdText');
  const thresholdInfo = getExceededThresholdsInfo(student);
-
+ const detailThresholdBox = document.getElementById('detailThresholdBox');
+ const detailThresholdText = document.getElementById('detailThresholdText');
+ if (detailThresholdBox && detailThresholdText) {
  if (thresholdInfo.hasExceeded) {
- thresholdBox.classList.remove('hidden');
- thresholdBox.classList.add('flex');
- thresholdText.textContent = thresholdInfo.summaryText;
+ detailThresholdBox.classList.remove('hidden');
+ detailThresholdBox.classList.add('flex');
+ detailThresholdText.textContent = thresholdInfo.summaryText;
  } else {
- thresholdBox.classList.add('hidden');
- thresholdBox.classList.remove('flex');
+ detailThresholdBox.classList.add('hidden');
+ detailThresholdBox.classList.remove('flex');
+ }
  }
 
- if (student.alerteCPE) {
+ const cpeBadge = document.getElementById('detailCpeBadge');
+ if (isAlerteCpe) {
  cpeBadge.classList.remove('hidden');
  cpeBadge.classList.add('inline-flex');
- cpeBtn.className = "relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-rose-600 soft-switch-track";
- cpeDot.className = "pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white soft-switch-thumb ring-0 transition duration-200 ease-in-out translate-x-5";
- cpeLabel.textContent = "ACTIVÉE (Alerte)";
- cpeLabel.className = "text-xs font-extrabold text-rose-700";
  } else {
  cpeBadge.classList.add('hidden');
  cpeBadge.classList.remove('inline-flex');
- cpeBtn.className = "relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-slate-300 soft-switch-track";
- cpeDot.className = "pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white soft-switch-thumb ring-0 transition duration-200 ease-in-out translate-x-0";
- cpeLabel.textContent = "Désactivée";
- cpeLabel.className = "text-xs font-semibold text-slate-500";
  }
 
- if (student.docNonRendu) {
+ const docBadge = document.getElementById('detailDocBadge');
+ if (isDocNonRendu) {
  docBadge.classList.remove('hidden');
  docBadge.classList.add('inline-flex');
- docBtn.className = "relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-amber-500 soft-switch-track";
- docDot.className = "pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white soft-switch-thumb ring-0 transition duration-200 ease-in-out translate-x-5";
- docLabel.textContent = "OUI (À rendre)";
- docLabel.className = "text-xs font-extrabold text-amber-700";
  } else {
  docBadge.classList.add('hidden');
  docBadge.classList.remove('inline-flex');
- docBtn.className = "relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-slate-300 soft-switch-track";
- docDot.className = "pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white soft-switch-thumb ring-0 transition duration-200 ease-in-out translate-x-0";
- docLabel.textContent = "Non";
- docLabel.className = "text-xs font-semibold text-slate-500";
+ }
+
+ const cpeBtn = document.getElementById('detailToggleCpeBtn');
+ const cpeDot = document.getElementById('detailToggleCpeDot');
+ const cpeLbl = document.getElementById('detailCpeStatusLabel');
+ if (isAlerteCpe) {
+ cpeBtn.classList.remove('bg-slate-300');
+ cpeBtn.classList.add('bg-rose-600');
+ cpeDot.classList.remove('translate-x-0');
+ cpeDot.classList.add('translate-x-5');
+ cpeLbl.textContent = "ACTIVÉE";
+ cpeLbl.className = "text-xs font-extrabold text-rose-700";
+ } else {
+ cpeBtn.classList.add('bg-slate-300');
+ cpeBtn.classList.remove('bg-rose-600');
+ cpeDot.classList.add('translate-x-0');
+ cpeDot.classList.remove('translate-x-5');
+ cpeLbl.textContent = "Désactivée";
+ cpeLbl.className = "text-xs font-semibold text-slate-500";
+ }
+
+ const docBtn = document.getElementById('detailToggleDocBtn');
+ const docDot = document.getElementById('detailToggleDocDot');
+ const docLbl = document.getElementById('detailDocStatusLabel');
+ if (isDocNonRendu) {
+ docBtn.classList.remove('bg-slate-300');
+ docBtn.classList.add('bg-amber-500');
+ docDot.classList.remove('translate-x-0');
+ docDot.classList.add('translate-x-5');
+ docLbl.textContent = "NON RENDU";
+ docLbl.className = "text-xs font-extrabold text-amber-700";
+ } else {
+ docBtn.classList.add('bg-slate-300');
+ docBtn.classList.remove('bg-amber-500');
+ docDot.classList.add('translate-x-0');
+ docDot.classList.remove('translate-x-5');
+ docLbl.textContent = "Non";
+ docLbl.className = "text-xs font-semibold text-slate-500";
  }
  }
 
@@ -4301,32 +4385,171 @@
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const motifNonConnuCount = getUnjustifiedUnknownReasonAbsences(student).length;
+ const sansMotifCount = countUnjustifiedAbsences(student);
+
+ const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
 
  document.getElementById('countRetards').textContent = retards;
  document.getElementById('countAbsences').textContent = absences;
- const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
  document.getElementById('countRetenues').textContent = `${formattedRetenues} h`;
  document.getElementById('countEmploiBloque').textContent = emploiBloque;
  document.getElementById('countExclusion').textContent = exclusion;
- document.getElementById('countAbsInjustifiees').textContent = motifNonConnuCount;
+ document.getElementById('countAbsInjustifiees').textContent = sansMotifCount;
  }
 
  // =========================================================
- // 9. FILTRAGE ET RÉCAPITULATIF
+ // 9. QR CODE CANTINE & SCANNER
+ // =========================================================
+ function generateCanteenQR(student) {
+ const qrContainer = document.getElementById('qrcodeCanvas');
+ qrContainer.innerHTML = '';
+ 
+ const badgeCode = student.badgeCantine && student.badgeCantine.trim() !== '' 
+ ? student.badgeCantine.trim() 
+ : `ELEVE:${student.nom.toUpperCase()}_${student.prenom}_${student.classe}`;
+
+ qrCodeObj = new QRCode(qrContainer, {
+ text: badgeCode,
+ width: 96,
+ height: 96,
+ colorDark: "#0f172a",
+ colorLight: "#ffffff",
+ correctLevel: QRCode.CorrectLevel.H
+ });
+ }
+
+ function updateCanteenBadgeNumber(val) {
+ if (!selectedStudentId) return;
+ const student = students.find(s => s.id === selectedStudentId);
+ if (student) {
+ student.badgeCantine = val;
+ saveStorage();
+ generateCanteenQR(student);
+ }
+ }
+
+ function updateStudentRepereFromGrid(studentId, val) {
+ const student = students.find(s => s.id === studentId);
+ if (student) {
+ student.badgeRepere = val.trim();
+ saveStorage();
+ }
+ }
+
+ function startBadgeScanner() {
+ const readerContainer = document.getElementById('scannerReaderContainer');
+ readerContainer.classList.remove('hidden');
+
+ html5QrCodeScanner = new Html5Qrcode("badgeQrReader");
+ const config = { fps: 10, qrbox: { width: 180, height: 180 } };
+
+ html5QrCodeScanner.start(
+ { facingMode: "environment" },
+ config,
+ (decodedText) => {
+ const input = document.getElementById('canteenBadgeInput');
+ input.value = decodedText;
+ updateCanteenBadgeNumber(decodedText);
+ stopBadgeScanner();
+ alert(`Badge scanné avec succès !\nCode détecté : ${decodedText}`);
+ },
+ (errorMessage) => {}
+ ).catch(err => {
+ alert("Impossible d'accéder à la caméra pour le scan.");
+ readerContainer.classList.add('hidden');
+ });
+ }
+
+ function stopBadgeScanner() {
+ const readerContainer = document.getElementById('scannerReaderContainer');
+ if (readerContainer) readerContainer.classList.add('hidden');
+ 
+ if (html5QrCodeScanner) {
+ html5QrCodeScanner.stop().then(() => {
+ html5QrCodeScanner.clear();
+ html5QrCodeScanner = null;
+ }).catch(() => {
+ html5QrCodeScanner = null;
+ });
+ }
+ }
+
+ // =========================================================
+ // 10. CONFIRMATION TOGGLES CANTINE & SORTIE
+ // =========================================================
+ function requestToggleCanteen(studentId, event) {
+ event.stopPropagation();
+ const student = students.find(s => s.id === studentId);
+ if (!student) return;
+
+ const isCurrentlyCanteen = student.regime === 'Demi-pensionnaire';
+ pendingToggleAction = { type: 'canteen', studentId: studentId };
+
+ document.getElementById('toggleModalTitle').textContent = isCurrentlyCanteen ? "Retirer de la cantine ?" : "Inscrire à la cantine ?";
+ document.getElementById('toggleModalMessage').innerHTML = `Voulez-vous passer <b>${sanitize(student.nom)} ${sanitize(student.prenom)}</b> en statut <b>${isCurrentlyCanteen ? 'Externe' : 'Demi-pensionnaire'}</b> ?`;
+ document.getElementById('toggleModalIcon').className = "w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto";
+ document.getElementById('btnExecuteToggle').className = "px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-2xl soft-btn-emerald transition";
+
+ document.getElementById('confirmToggleModal').classList.remove('hidden');
+ lucide.createIcons();
+ }
+
+ function requestToggleExit(studentId, event) {
+ event.stopPropagation();
+ const student = students.find(s => s.id === studentId);
+ if (!student) return;
+
+ const isCurrentlyAllowed = student.autorisationSortie === 'Oui';
+ pendingToggleAction = { type: 'exit', studentId: studentId };
+
+ document.getElementById('toggleModalTitle').textContent = isCurrentlyAllowed ? "Interdire la sortie ?" : "Autoriser la sortie ?";
+ document.getElementById('toggleModalMessage').innerHTML = `Confirmez-vous que <b>${sanitize(student.nom)} ${sanitize(student.prenom)}</b> est désormais <b>${isCurrentlyAllowed ? 'INTERDIT(E) de sortie' : 'AUTORISÉ(E) à sortir'}</b> ?`;
+ document.getElementById('toggleModalIcon').className = "w-12 h-12 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto";
+ document.getElementById('btnExecuteToggle').className = "px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold rounded-2xl soft-btn-indigo transition";
+
+ document.getElementById('confirmToggleModal').classList.remove('hidden');
+ lucide.createIcons();
+ }
+
+ function executePendingToggle() {
+ if (!pendingToggleAction) return;
+ const student = students.find(s => s.id === pendingToggleAction.studentId);
+ if (!student) return;
+
+ if (pendingToggleAction.type === 'canteen') {
+ student.regime = (student.regime === 'Demi-pensionnaire') ? 'Externe' : 'Demi-pensionnaire';
+ } else if (pendingToggleAction.type === 'exit') {
+ student.autorisationSortie = (student.autorisationSortie === 'Oui') ? 'Non' : 'Oui';
+ }
+
+ saveStorage();
+ closeModal('confirmToggleModal');
+ filterStudents();
+ pendingToggleAction = null;
+ }
+
+ // =========================================================
+ // 11. FILTRES & RECHERCHE
  // =========================================================
  function setQuickFilter(filterType) {
  currentQuickFilter = filterType;
- const buttons = ['All', 'CPE', 'Doc', 'Canteen', 'NoExit'];
- buttons.forEach(b => {
- const btn = document.getElementById(`btnFilter${b}`);
+ const buttons = ['btnFilterAll', 'btnFilterCPE', 'btnFilterDoc', 'btnFilterCanteen', 'btnFilterNoExit'];
+ buttons.forEach(id => {
+ const btn = document.getElementById(id);
  if (btn) {
  btn.className = "px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-slate-600 border border-slate-200/70 hover:bg-slate-50 soft-pill flex items-center gap-1.5 transition";
  }
  });
 
- const map = { 'all': 'All', 'cpe': 'CPE', 'doc': 'Doc', 'canteen': 'Canteen', 'no-exit': 'NoExit' };
- const activeBtn = document.getElementById(`btnFilter${map[filterType]}`);
+ const activeId = {
+ 'all': 'btnFilterAll',
+ 'cpe': 'btnFilterCPE',
+ 'doc': 'btnFilterDoc',
+ 'canteen': 'btnFilterCanteen',
+ 'no-exit': 'btnFilterNoExit'
+ }[filterType];
+
+ const activeBtn = document.getElementById(activeId);
  if (activeBtn) {
  if (filterType === 'cpe') {
  activeBtn.className = "px-3.5 py-1.5 rounded-full text-xs font-semibold bg-rose-600 text-white soft-btn-rose flex items-center gap-1.5 transition";
@@ -4353,6 +4576,7 @@
  const reverseFullName = `${student.prenom} ${student.nom}`.toLowerCase();
  const badge = (student.badgeCantine || '').toLowerCase();
  const repere = (student.badgeRepere || '').toLowerCase();
+ 
  const matchesSearch = fullName.includes(query) || reverseFullName.includes(query) || (student.classe || '').toLowerCase().includes(query) || badge.includes(query) || repere.includes(query);
  const matchesClass = selectedClass === "" || student.classe === selectedClass;
  
@@ -4373,12 +4597,14 @@
  renderStudentsGrid(filtered);
  }
 
+ // =========================================================
+ // 12. RÉCAPITULATIF ÉVÉNEMENTS (ONGLETS)
+ // =========================================================
  function updateRecapBadges() {
- updateAutoCpeAlerts();
  const categories = ['retard', 'absence', 'retenue', 'emploi_bloque', 'exclusion', 'abs_injustifiee', 'carnet'];
  categories.forEach(cat => {
  const count = students.filter(s => (s.events || []).some(e => {
- if (cat === 'abs_injustifiee') return isEventMotifNonEncoreConnu(e);
+ if (cat === 'abs_injustifiee') return isSansMotifEvent(e);
  if (e.type === cat) return true;
  const motifStatut = getStatutDetailFromMotif(e.motif);
  if (cat === 'emploi_bloque' && motifStatut === 'emploi du temps bloqué') return true;
@@ -4386,8 +4612,8 @@
  if (cat === 'retenue' && motifStatut === 'Retenue') return true;
  return false;
  })).length;
- const badge = document.getElementById(`badge-${cat}`);
- if (badge) badge.textContent = count;
+ const badgeEl = document.getElementById(`badge-${cat}`);
+ if (badgeEl) badgeEl.textContent = count;
  });
  }
 
@@ -4396,356 +4622,115 @@
  const tabs = document.querySelectorAll('.recap-tab');
  tabs.forEach(t => {
  t.className = "recap-tab shrink-0 px-3.5 py-2 rounded-2xl text-xs font-semibold flex items-center gap-1.5 transition text-slate-600 hover:bg-slate-100";
- const b = t.querySelector('span[id^="badge-"]');
- if (b) b.className = "bg-slate-200 text-slate-700 text-[10px] px-1.5 py-0.5 rounded-full";
+ const badge = t.querySelector('span[id^="badge-"]');
+ if (badge) badge.className = "bg-slate-200 text-slate-700 text-[10px] px-1.5 py-0.5 rounded-full";
  });
 
  const activeTab = document.getElementById(`tab-${cat}`);
  if (activeTab) {
  activeTab.className = "recap-tab shrink-0 px-3.5 py-2 rounded-2xl text-xs font-semibold flex items-center gap-1.5 transition bg-indigo-600 text-white soft-btn-indigo";
- const b = activeTab.querySelector('span[id^="badge-"]');
- if (b) b.className = "bg-indigo-800 text-white text-[10px] px-1.5 py-0.5 rounded-full";
+ const badge = activeTab.querySelector('span[id^="badge-"]');
+ if (badge) badge.className = "bg-indigo-700 text-white text-[10px] px-1.5 py-0.5 rounded-full";
  }
 
  renderRecapCategoryCards(cat);
  }
 
  // =========================================================
- // 10. MODALES DE CONFIRMATION & ACTIONS
- // =========================================================
- function openResetModal() {
- document.getElementById('resetDbModal').classList.remove('hidden');
- lucide.createIcons();
- }
-
- function executeResetDb() {
- students = [];
- localStorage.removeItem(STORAGE_KEY);
- saveStorage();
- populateClassFilter();
- filterStudents();
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- closeModal('resetDbModal');
- alert("La liste des élèves a été entièrement réinitialisée.");
- }
-
- function openDelete3emeModal() {
- const count3eme = students.filter(s => is3emeClass(s.classe)).length;
- const textEl = document.getElementById('delete3emeModalText');
- if (textEl) {
- textEl.innerHTML = count3eme > 0
- ? `Voulez-vous supprimer les <b>${count3eme} élève(s) de 3ème</b> ainsi que leur historique Vie Scolaire ?`
- : `Aucun élève de 3ème n'est actuellement enregistré dans la base.`;
- }
- document.getElementById('delete3emeModal').classList.remove('hidden');
- lucide.createIcons();
- }
-
- function executeDelete3emeStudents() {
- const initialCount = students.length;
- students = students.filter(s => !is3emeClass(s.classe));
- const removedCount = initialCount - students.length;
-
- if (Array.isArray(appSettings.cpeClasses)) {
- appSettings.cpeClasses = appSettings.cpeClasses.filter(cls => !is3emeClass(cls));
- saveSettings();
- }
-
- saveStorage();
- populateClassFilter();
- populateSettingsClassesUI();
- filterStudents();
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- closeModal('delete3emeModal');
-
- if (removedCount > 0) {
- alert(`${removedCount} élève(s) de 3ème supprimé(s) avec succès.`);
- } else {
- alert("Aucun élève de 3ème à supprimer.");
- }
- }
-
- function openClearVieScolaireModal() {
- document.getElementById('clearVieScolaireModal').classList.remove('hidden');
- lucide.createIcons();
- }
-
- function executeClearVieScolaireData() {
- students.forEach(s => {
- s.events = [];
- });
- saveStorage();
- filterStudents();
- if (selectedStudentId) {
- const st = students.find(s => s.id === selectedStudentId);
- if (st) {
- updateCounters(st);
- renderHistoryTable(st);
- updateDetailCardBadgesAndToggles(st);
- }
- }
- if (document.getElementById('pageRecap') && !document.getElementById('pageRecap').classList.contains('hidden')) {
- renderCurrentRecapView();
- updateRecapBadges();
- }
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- closeModal('clearVieScolaireModal');
- alert("Tous les événements de l'importation Vie Scolaire ont été supprimés.");
- }
-
- function requestToggleCanteen(studentId, event) {
- if (event) event.stopPropagation();
- const student = students.find(s => s.id === studentId);
- if (!student) return;
-
- const willBeCanteen = student.regime !== 'Demi-pensionnaire';
- pendingToggleAction = { type: 'canteen', studentId, newValue: willBeCanteen };
-
- const titleEl = document.getElementById('toggleModalTitle');
- const msgEl = document.getElementById('toggleModalMessage');
- const iconEl = document.getElementById('toggleModalIcon');
- const btnEl = document.getElementById('btnExecuteToggle');
-
- titleEl.textContent = willBeCanteen ? "Inscrire à la Cantine ?" : "Retirer de la Cantine ?";
- msgEl.innerHTML = willBeCanteen 
- ? `Confirmez-vous le passage de <b>${sanitize(student.prenom)} ${sanitize(student.nom)}</b> au régime <b>Demi-pensionnaire</b> ?` 
- : `Confirmez-vous que <b>${sanitize(student.prenom)} ${sanitize(student.nom)}</b> passe en régime <b>Externe</b> ?`;
-
- iconEl.className = "w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-xs";
- btnEl.className = "px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-2xl soft-btn-emerald transition";
-
- document.getElementById('confirmToggleModal').classList.remove('hidden');
- lucide.createIcons();
- }
-
- function requestToggleExit(studentId, event) {
- if (event) event.stopPropagation();
- const student = students.find(s => s.id === studentId);
- if (!student) return;
-
- const willAllowExit = student.autorisationSortie === 'Non';
- pendingToggleAction = { type: 'exit', studentId, newValue: willAllowExit };
-
- const titleEl = document.getElementById('toggleModalTitle');
- const msgEl = document.getElementById('toggleModalMessage');
- const iconEl = document.getElementById('toggleModalIcon');
- const btnEl = document.getElementById('btnExecuteToggle');
-
- titleEl.textContent = willAllowExit ? "Autoriser la sortie ?" : "Interdire la sortie ?";
- msgEl.innerHTML = willAllowExit 
- ? `Confirmez-vous l'<b>AUTORISATION</b> de sortie pour <b>${sanitize(student.prenom)} ${sanitize(student.nom)}</b> ?` 
- : `Confirmez-vous l'<b>INTERDICTION</b> de sortie pour <b>${sanitize(student.prenom)} ${sanitize(student.nom)}</b> ?`;
-
- iconEl.className = willAllowExit 
- ? "w-12 h-12 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto shadow-xs" 
- : "w-12 h-12 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center mx-auto shadow-xs";
-
- btnEl.className = willAllowExit 
- ? "px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold rounded-2xl soft-btn-indigo transition" 
- : "px-4 py-2 bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold rounded-2xl soft-btn-rose transition";
-
- document.getElementById('confirmToggleModal').classList.remove('hidden');
- lucide.createIcons();
- }
-
- function executePendingToggle() {
- if (!pendingToggleAction) return;
- const { type, studentId, newValue } = pendingToggleAction;
- const student = students.find(s => s.id === studentId);
- 
- if (student) {
- if (type === 'canteen') {
- student.regime = newValue ? 'Demi-pensionnaire' : 'Externe';
- if (newValue && !student.badgeCantine) {
- student.badgeCantine = `CANTINE_${student.id.slice(0,8).toUpperCase()}`;
- }
- } else if (type === 'exit') {
- student.autorisationSortie = newValue ? 'Oui' : 'Non';
- }
- saveStorage();
- filterStudents();
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- if (selectedStudentId === studentId) openStudentDetail(studentId);
- }
-
- pendingToggleAction = null;
- closeModal('confirmToggleModal');
- }
-
- function updateStudentRepereFromGrid(studentId, newVal) {
- const student = students.find(s => s.id === studentId);
- if (student) {
- student.badgeRepere = newVal.trim();
- saveStorage();
- }
- }
-
- // =========================================================
- // 11. GESTION QR CODE CANTINE & SCANNER CAMÉRA
- // =========================================================
- function generateCanteenQRCode(text) {
- const container = document.getElementById('qrcodeCanvas');
- container.innerHTML = '';
- if (!text) return;
-
- try {
- qrCodeObj = new QRCode(container, {
- text: text,
- width: 100,
- height: 100,
- colorDark: "#0f172a",
- colorLight: "#ffffff",
- correctLevel: QRCode.CorrectLevel.H
- });
- } catch(e) {
- console.error("Erreur génération QR code", e);
- }
- }
-
- function updateCanteenBadgeNumber(newVal) {
- if (!selectedStudentId) return;
- const student = students.find(s => s.id === selectedStudentId);
- if (student) {
- student.badgeCantine = newVal.trim();
- saveStorage();
- generateCanteenQRCode(newVal.trim() || `CANTINE_${student.id.slice(0,8).toUpperCase()}`);
- }
- }
-
- function startBadgeScanner() {
- const container = document.getElementById('scannerReaderContainer');
- container.classList.remove('hidden');
-
- if (html5QrCodeScanner) {
- stopBadgeScanner();
- }
-
- try {
- html5QrCodeScanner = new Html5Qrcode("badgeQrReader");
- const config = { fps: 10, qrbox: { width: 180, height: 180 } };
-
- html5QrCodeScanner.start(
- { facingMode: "environment" },
- config,
- (decodedText) => {
- document.getElementById('canteenBadgeInput').value = decodedText;
- updateCanteenBadgeNumber(decodedText);
- stopBadgeScanner();
- alert(`Badge scanné avec succès : ${decodedText}`);
- },
- (errorMessage) => { }
- ).catch((err) => {
- console.error("Impossible d'accéder à la caméra", err);
- alert("Accès caméra refusé ou indisponible. Vérifiez les permissions de votre navigateur.");
- container.classList.add('hidden');
- });
- } catch(e) {
- console.error("Scanner error", e);
- container.classList.add('hidden');
- }
- }
-
- function stopBadgeScanner() {
- const container = document.getElementById('scannerReaderContainer');
- if (container) container.classList.add('hidden');
-
- if (html5QrCodeScanner) {
- html5QrCodeScanner.stop().then(() => {
- html5QrCodeScanner.clear();
- html5QrCodeScanner = null;
- }).catch((err) => {
- html5QrCodeScanner = null;
- });
- }
- }
-
- // =========================================================
- // 12. MODALS & CRUD ÉVÉNEMENTS
+ // 13. GESTION DES ÉVÉNEMENTS & PUNITIONS (MODALE)
  // =========================================================
  function openEventModal(type) {
- const modal = document.getElementById('eventModal');
+ if (!selectedStudentId) return;
+
  document.getElementById('eventTypeInput').value = type;
- 
  const now = new Date();
  now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
  document.getElementById('eventDateInput').value = now.toISOString().slice(0, 16);
- document.getElementById('eventMotifInput').value = "";
+ document.getElementById('eventMotifInput').value = '';
 
- const titleMap = {
- 'retard': 'Enregistrer un Retard',
- 'absence': 'Enregistrer une Absence',
- 'retenue': 'Enregistrer une Retenue',
- 'emploi_bloque': 'Emploi du temps bloqué',
- 'exclusion': 'Exclusion de cours',
- 'carnet': 'Oubli de Carnet / Matériel',
- 'pronote': 'Ajouter Absence / Punition Pronote'
+ const justifiedField = document.getElementById('justifiedField');
+ const durationField = document.getElementById('durationField');
+ const pronoteField = document.getElementById('pronotePunitionTypeField');
+
+ justifiedField.classList.add('hidden');
+ durationField.classList.add('hidden');
+ pronoteField.classList.add('hidden');
+
+ const titles = {
+ 'retard': 'Ajouter un Retard',
+ 'absence': 'Ajouter une Absence',
+ 'retenue': 'Ajouter une Retenue / Punition',
+ 'emploi_bloque': 'Ajouter un Emploi du temps bloqué',
+ 'exclusion': 'Ajouter une Exclusion de cours',
+ 'abs_injustifiee': 'Ajouter une absence sans motif',
+ 'carnet': 'Signaler un Oubli de Carnet'
  };
- document.getElementById('eventModalTitle').textContent = titleMap[type] || 'Événement';
+ document.getElementById('eventModalTitle').textContent = titles[type] || 'Ajouter un événement';
 
- document.getElementById('justifiedField').classList.toggle('hidden', type !== 'absence' && type !== 'retard');
- document.getElementById('durationField').classList.toggle('hidden', type !== 'retenue');
- document.getElementById('pronotePunitionTypeField').classList.toggle('hidden', type !== 'pronote');
+ if (type === 'absence' || type === 'retard' || type === 'abs_injustifiee') {
+ justifiedField.classList.remove('hidden');
+ } else if (type === 'retenue') {
+ durationField.classList.remove('hidden');
+ pronoteField.classList.remove('hidden');
+ } else if (type === 'observation') {
+ pronoteField.classList.remove('hidden');
+ }
 
- modal.classList.remove('hidden');
+ document.getElementById('eventModal').classList.remove('hidden');
+ lucide.createIcons();
  }
 
  function handleSaveEvent(e) {
  e.preventDefault();
+ if (!selectedStudentId) return;
+
  const type = document.getElementById('eventTypeInput').value;
- const dateVal = document.getElementById('eventDateInput').value;
- const motifVal = document.getElementById('eventMotifInput').value.trim();
+ const date = document.getElementById('eventDateInput').value;
+ const motif = document.getElementById('eventMotifInput').value.trim();
 
  const student = students.find(s => s.id === selectedStudentId);
  if (!student) return;
-
- let finalType = type;
- let pronoteTypeVal = null;
-
- if (type === 'pronote') {
- pronoteTypeVal = document.getElementById('eventPronoteTypeInput').value;
- const lowerP = pronoteTypeVal.toLowerCase();
- if (lowerP.includes('retenue') || lowerP.includes('colle')) finalType = 'retenue';
- else if (lowerP.includes('exclusion')) finalType = 'exclusion';
- else if (lowerP.includes('emploi du temps bloqué') || lowerP.includes('emploi du temps bloque')) finalType = 'emploi_bloque';
- else if (lowerP.includes('absence injustifiée') || lowerP.includes('motif non encore connu')) finalType = 'abs_injustifiee';
- else finalType = 'observation';
- }
+ if (!student.events) student.events = [];
 
  const newEvent = {
  id: generateUUID(),
- type: finalType,
- date: dateVal || new Date().toISOString().slice(0, 16),
- motif: motifVal || (pronoteTypeVal ? `${pronoteTypeVal}` : 'Aucun détail'),
- justified: (finalType === 'absence' || finalType === 'retard') ? document.getElementById('eventJustifiedInput').value : null,
- duration: finalType === 'retenue' ? parseInt(document.getElementById('eventDurationInput').value, 10) : null,
- pronoteType: pronoteTypeVal
+ type: type,
+ date: date,
+ motif: motif
  };
 
- if (!student.events) student.events = [];
- student.events.push(newEvent);
+ if (type === 'absence' || type === 'retard' || type === 'abs_injustifiee') {
+ newEvent.justified = document.getElementById('eventJustifiedInput').value;
+ } else if (type === 'retenue') {
+ newEvent.duration = parseFloat(document.getElementById('eventDurationInput').value) || 1;
+ newEvent.pronoteType = document.getElementById('eventPronoteTypeInput').value;
+ } else if (type === 'observation') {
+ newEvent.pronoteType = document.getElementById('eventPronoteTypeInput').value;
+ }
 
+ student.events.push(newEvent);
  saveStorage();
- openStudentDetail(student.id);
  closeModal('eventModal');
+ updateDetailCardBadgesAndToggles(student);
+ updateCounters(student);
+ renderHistoryTable(student);
  }
 
  function deleteEvent(eventId) {
+ if (!selectedStudentId) return;
  const student = students.find(s => s.id === selectedStudentId);
  if (!student) return;
 
- student.events = (student.events || []).filter(e => e.id !== eventId);
+ student.events = student.events.filter(e => e.id !== eventId);
  saveStorage();
- openStudentDetail(student.id);
+ updateDetailCardBadgesAndToggles(student);
+ updateCounters(student);
+ renderHistoryTable(student);
  }
 
+ // =========================================================
+ // 14. GESTION ÉLÈVES & BASE DE DONNÉES
+ // =========================================================
  function openAddStudentModal() {
  document.getElementById('addStudentForm').reset();
  document.getElementById('addStudentModal').classList.remove('hidden');
@@ -4753,37 +4738,35 @@
 
  function handleAddStudent(e) {
  e.preventDefault();
- const nom = document.getElementById('newNom').value.trim().toUpperCase();
+ const nom = document.getElementById('newNom').value.trim();
  const prenom = document.getElementById('newPrenom').value.trim();
  const classe = document.getElementById('newClasse').value.trim();
  const regime = document.getElementById('newRegime').value;
  const autorisation = document.getElementById('newAutorisation').value;
  const prof = document.getElementById('newProf').value.trim();
- const alerteCpe = document.getElementById('newAlerteCpe').value === 'Oui';
+ const alerteCPE = document.getElementById('newAlerteCpe').value === 'Oui';
  const docNonRendu = document.getElementById('newDocNonRendu').value === 'Oui';
 
- const newId = generateUUID();
-
  const newStudent = {
- id: newId,
- nom: nom,
+ id: generateUUID(),
+ nom: nom.toUpperCase(),
  prenom: prenom,
  classe: classe,
  regime: regime,
  autorisationSortie: autorisation,
- alerteCPE: alerteCpe,
+ alerteCPE: alerteCPE,
  docNonRendu: docNonRendu,
  profPrincipal: prof,
  badgeRepere: '',
- badgeCantine: regime === 'Demi-pensionnaire' ? `CANTINE_${newId.slice(0,8).toUpperCase()}` : '',
+ badgeCantine: '',
  events: []
  };
 
  students.push(newStudent);
  saveStorage();
  populateClassFilter();
- renderStudentsGrid();
  closeModal('addStudentModal');
+ filterStudents();
  }
 
  function confirmDeleteStudent() {
@@ -4798,526 +4781,126 @@
  showListPage();
  }
 
- // =========================================================
- // 13. IMPORTATION ÉLÈVES & PRONOTE
- // =========================================================
- function triggerFileImport() {
- document.getElementById('fileInput').click();
+ function openDelete3emeModal() {
+ const count3eme = students.filter(s => is3emeClass(s.classe)).length;
+ const modalText = document.getElementById('delete3emeModalText');
+ if (modalText) {
+ modalText.innerHTML = count3eme > 0
+ ? `Voulez-vous supprimer définitivement les <b>${count3eme} élève(s) de 3ème</b> ainsi que tout leur historique Vie Scolaire ?`
+ : `Aucun élève en classe de <b>3ème</b> n'est actuellement présent dans la base.`;
  }
-
- function triggerAbsenceImport() {
- document.getElementById('confirmImportPronoteModal').classList.remove('hidden');
+ document.getElementById('delete3emeModal').classList.remove('hidden');
  lucide.createIcons();
  }
 
- function confirmAndTriggerAbsenceImport() {
- closeModal('confirmImportPronoteModal');
- document.getElementById('absenceFileInput').click();
- }
+ function executeDelete3emeStudents() {
+ const initialCount = students.length;
+ const remainingStudents = students.filter(s => !is3emeClass(s.classe));
+ const deletedCount = initialCount - remainingStudents.length;
 
- function detectStudentInText(lineText) {
- const normalizedLineNoSpace = normalizeNameForMatch(lineText);
- const normalizedLineWords = ' ' + normalizeWordsForMatch(lineText) + ' ';
- if (!normalizedLineNoSpace || normalizedLineNoSpace.length < 3) return null;
-
- for (const s of students) {
- const normNom = normalizeNameForMatch(s.nom);
- const normPrenom = normalizeNameForMatch(s.prenom);
- if (normNom.length >= 2 && normPrenom.length >= 2) {
- if (normalizedLineNoSpace.includes(normNom + normPrenom) || normalizedLineNoSpace.includes(normPrenom + normNom)) {
- return s;
- }
- }
-
- const wordsNom = normalizeWordsForMatch(s.nom);
- const wordsPrenom = normalizeWordsForMatch(s.prenom);
- if (wordsNom.length >= 2 && wordsPrenom.length >= 2) {
- if (normalizedLineWords.includes(' ' + wordsNom + ' ') && normalizedLineWords.includes(' ' + wordsPrenom + ' ')) {
- return s;
- }
- }
- }
- return null;
- }
-
- function parseAndAttachEventsFromText(textLines, ignoreCantineMidi = false) {
- let matchedEventsCount = 0;
- let affectedStudents = new Set();
- let ignoredCantineCount = 0;
- let currentDetectedStudent = null;
-
- const isCantineMidiEntry = (str) => {
- if (!str) return false;
- const lower = str.toLowerCase();
- return lower.includes('cantine') || lower.includes('demi-pension') || lower.includes('repas') || lower.includes('restauration') || lower.includes('pause méridienne') || lower.includes('pause meridienne') || /\bmidi\b/.test(lower);
- };
-
- textLines.forEach(rawLine => {
- const line = rawLine.trim();
- if (!line || line.length < 3) return;
-
- const foundStudent = detectStudentInText(line);
- if (foundStudent) {
- currentDetectedStudent = foundStudent;
- }
-
- if (!currentDetectedStudent) return;
-
- const lower = line.toLowerCase();
-
- if (ignoreCantineMidi && isCantineMidiEntry(line)) {
- ignoredCantineCount++;
+ if (deletedCount === 0) {
+ closeModal('delete3emeModal');
+ alert("Aucun élève de 3ème trouvé dans la base de données.");
  return;
  }
 
- let eventType = null;
- let pronoteLabel = null;
- let isJustified = 'Non';
- let durationHours = 1;
-
- const hasOuiKeyword = /\boui\b/i.test(line);
- const isExplicitlyNotJustified = lower.includes('non justifi') || lower.includes('injustifi') || /\bnon\b/i.test(line);
-
- if (hasOuiKeyword || (lower.includes('justifi') && !isExplicitlyNotJustified)) {
- isJustified = 'Oui';
+ students = remainingStudents;
+ if (selectedStudentId && !students.some(s => s.id === selectedStudentId)) {
+ selectedStudentId = null;
  }
-
- if (lower.includes('retard')) {
- eventType = 'retard';
- } else if (lower.includes('absence') || lower.includes('absent')) {
- eventType = 'absence';
- } else if (lower.includes('retenue') || lower.includes('colle')) {
- eventType = 'retenue';
- pronoteLabel = 'Retenue';
- const parsedHours = parseDurationStringToHours(line);
- durationHours = parsedHours !== null ? parsedHours : 1;
- } else if (lower.includes('exclusion')) {
- eventType = 'exclusion';
- pronoteLabel = 'Exclusion de cours';
- } else if (lower.includes('emploi du temps bloqué') || lower.includes('emploi du temps bloque')) {
- eventType = 'emploi_bloque';
- pronoteLabel = 'emploi du temps bloqué';
- } else if (lower.includes('carnet') || lower.includes('oubli')) {
- eventType = 'carnet';
- } else if (lower.includes('punition') || lower.includes('sanction') || lower.includes('avertissement') || lower.includes('observation') || lower.includes('devoir supplémentaire')) {
- eventType = 'observation';
- pronoteLabel = 'Punition / Observation Pronote';
- }
-
- if (eventType) {
- if (!currentDetectedStudent.events) currentDetectedStudent.events = [];
-
- const extractedDate = extractDateFromText(line);
- const eventDate = extractedDate || new Date().toISOString().slice(0, 16);
-
- const alreadyExists = currentDetectedStudent.events.some(ev => 
- ev.type === eventType && 
- ev.date.slice(0, 10) === eventDate.slice(0, 10) && 
- ev.motif === line
- );
-
- if (!alreadyExists) {
- currentDetectedStudent.events.push({
- id: generateUUID(),
- type: eventType,
- date: eventDate,
- motif: line,
- justified: (eventType === 'absence' || eventType === 'retard') ? isJustified : null,
- duration: eventType === 'retenue' ? durationHours : null,
- pronoteType: pronoteLabel
- });
-
- matchedEventsCount++;
- affectedStudents.add(currentDetectedStudent.id);
- }
- }
- });
-
- return { matchedEventsCount, affectedStudentsCount: affectedStudents.size, ignoredCantineCount };
- }
-
- async function importAbsenceDataFile(event) {
- const file = event.target.files[0];
- if (!file) return;
-
- const fileName = file.name.toLowerCase();
- const ignoreCantineMidi = !!appSettings.ignoreCantineMidiOnPronoteImport;
-
- try {
- students.forEach(s => {
- s.events = [];
- });
-
- if (fileName.endsWith('.pdf')) {
- const arrayBuffer = await file.arrayBuffer();
- const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
- let allLines = [];
-
- for (let i = 1; i <= pdf.numPages; i++) {
- const page = await pdf.getPage(i);
- const textContent = await page.getTextContent();
- const items = textContent.items;
- 
- items.sort((a, b) => {
- const yDiff = Math.abs(b.transform[5] - a.transform[5]);
- if (yDiff > 5) return b.transform[5] - a.transform[5];
- return a.transform[4] - b.transform[4];
- });
-
- let currentY = null;
- let currentLineStr = "";
-
- items.forEach(item => {
- const y = item.transform[5];
- if (currentY === null || Math.abs(y - currentY) <= 5) {
- currentLineStr += (currentLineStr ? " " : "") + item.str;
- currentY = y;
- } else {
- if (currentLineStr.trim()) allLines.push(currentLineStr.trim());
- currentLineStr = item.str;
- currentY = y;
- }
- });
- if (currentLineStr.trim()) allLines.push(currentLineStr.trim());
- }
-
- const res = parseAndAttachEventsFromText(allLines, ignoreCantineMidi);
- finalizeAbsenceImport(res);
-
- } else {
- const reader = new FileReader();
- reader.onload = function(e) {
- try {
- const data = new Uint8Array(e.target.result);
- const workbook = XLSX.read(data, { type: 'array' });
- const firstSheetName = workbook.SheetNames[0];
- const worksheet = workbook.Sheets[firstSheetName];
- const jsonRows = XLSX.utils.sheet_to_json(worksheet, { defval: "" });
-
- if (jsonRows && jsonRows.length > 0) {
- const structuredRes = parseStructuredSpreadsheetRows(jsonRows, ignoreCantineMidi);
- if (structuredRes.matchedEventsCount > 0) {
- finalizeAbsenceImport(structuredRes);
- return;
- }
- }
-
- const rawArrays = XLSX.utils.sheet_to_json(worksheet, { header: 1, defval: "" });
- const lines = rawArrays.map(row => row.filter(cell => cell !== "").join(" | "));
- const res = parseAndAttachEventsFromText(lines, ignoreCantineMidi);
- finalizeAbsenceImport(res);
- } catch(err) {
- alert("Erreur lecture fichier : " + err.message);
- }
- };
- reader.readAsArrayBuffer(file);
- }
- } catch (err) {
- alert("Erreur d'importation PRONOTE : " + err.message);
- }
- event.target.value = '';
- }
-
- function parseStructuredSpreadsheetRows(rows, ignoreCantineMidi = false) {
- let matchedEventsCount = 0;
- let affectedStudents = new Set();
- let ignoredCantineCount = 0;
-
- const isCantineMidiEntry = (str) => {
- if (!str) return false;
- const lower = str.toLowerCase();
- return lower.includes('cantine') || lower.includes('demi-pension') || lower.includes('repas') || lower.includes('restauration') || lower.includes('pause méridienne') || lower.includes('pause meridienne') || /\bmidi\b/.test(lower);
- };
-
- rows.forEach(row => {
- const keys = Object.keys(row);
- const getCol = (names) => {
- const foundKey = keys.find(k => names.some(n => k.toLowerCase().trim().includes(n.toLowerCase())));
- return foundKey ? row[foundKey] : "";
- };
-
- const nom = String(getCol(["nom"])).trim();
- const prenom = String(getCol(["prénom", "prenom"])).trim();
- const fullNameCol = String(getCol(["élève", "eleve", "identité"])).trim();
-
- let targetStudent = null;
- if (nom && prenom) {
- targetStudent = detectStudentInText(`${nom} ${prenom}`);
- }
- if (!targetStudent && fullNameCol) {
- targetStudent = detectStudentInText(fullNameCol);
- }
- if (!targetStudent) {
- const combined = Object.values(row).join(" ");
- targetStudent = detectStudentInText(combined);
- }
-
- if (!targetStudent) return;
-
- const typeRaw = String(getCol(["type", "nature", "événement", "evenement", "rubrique"])).toLowerCase();
- const motifRaw = String(getCol(["motif", "raison", "commentaire", "détail", "detail", "libellé", "libelle"])).trim();
- const justRaw = String(getCol(["justifi", "régularisé", "regularise", "état", "etat"])).toLowerCase();
- const dateRaw = getCol(["date", "début", "debut", "jour"]);
- const dureeRaw = getCol(["durée", "duree", "heures", "heure", "nb h", "volume"]);
-
- const combinedText = `${typeRaw} ${motifRaw} ${justRaw}`;
- if (ignoreCantineMidi && isCantineMidiEntry(combinedText)) {
- ignoredCantineCount++;
- return;
- }
-
- let eventType = null;
- let pronoteLabel = null;
- let durationHours = 1;
-
- if (typeRaw.includes("retard") || motifRaw.toLowerCase().includes("retard")) eventType = "retard";
- else if (typeRaw.includes("absence") || motifRaw.toLowerCase().includes("absence")) eventType = "absence";
- else if (typeRaw.includes("retenue") || typeRaw.includes("colle") || motifRaw.toLowerCase().includes("retenue")) {
- eventType = "retenue";
- pronoteLabel = "Retenue";
- const parsedDurCol = parseDurationStringToHours(dureeRaw);
- const parsedDurMotif = parseDurationStringToHours(motifRaw);
- durationHours = parsedDurCol !== null ? parsedDurCol : (parsedDurMotif !== null ? parsedDurMotif : 1);
- }
- else if (typeRaw.includes("exclusion") || motifRaw.toLowerCase().includes("exclusion")) { eventType = "exclusion"; pronoteLabel = "Exclusion de cours"; }
- else if (typeRaw.includes("emploi du temps bloqué") || typeRaw.includes("emploi du temps bloque") || motifRaw.toLowerCase().includes("emploi du temps bloqué") || motifRaw.toLowerCase().includes("emploi du temps bloque")) { eventType = "emploi_bloque"; pronoteLabel = "emploi du temps bloqué"; }
- else if (typeRaw.includes("carnet") || typeRaw.includes("oubli")) eventType = "carnet";
- else if (typeRaw.includes("punition") || typeRaw.includes("sanction") || typeRaw.includes("observation") || typeRaw.includes("avertissement")) {
- eventType = "observation";
- pronoteLabel = String(getCol(["type", "nature"])).trim() || "Punition Pronote";
- }
-
- if (!eventType) return;
-
- const hasOuiKeyword = /\boui\b/i.test(justRaw) || /\boui\b/i.test(motifRaw);
- const isExplicitlyUnjustified = justRaw.includes("non") || justRaw.includes("injustifi") || motifRaw.toLowerCase().includes("non justifi") || motifRaw.toLowerCase().includes("injustifi");
- const isJustified = (hasOuiKeyword || (justRaw.includes("justifi") && !isExplicitlyUnjustified)) ? "Oui" : "Non";
-
- const formattedIsoDate = formatDateValueToIsoLocal(dateRaw) || extractDateFromText(motifRaw) || new Date().toISOString().slice(0, 16);
-
- if (!targetStudent.events) targetStudent.events = [];
-
- const finalMotif = motifRaw || typeRaw || "Import Pronote";
- const alreadyExists = targetStudent.events.some(ev => 
- ev.type === eventType && 
- ev.date.slice(0, 10) === formattedIsoDate.slice(0, 10) && 
- ev.motif === finalMotif
- );
-
- if (!alreadyExists) {
- targetStudent.events.push({
- id: generateUUID(),
- type: eventType,
- date: formattedIsoDate,
- motif: finalMotif,
- justified: (eventType === 'absence' || eventType === 'retard') ? isJustified : null,
- duration: eventType === 'retenue' ? durationHours : null,
- pronoteType: pronoteLabel
- });
-
- matchedEventsCount++;
- affectedStudents.add(targetStudent.id);
- }
- });
-
- return { matchedEventsCount, affectedStudentsCount: affectedStudents.size, ignoredCantineCount };
- }
-
- function finalizeAbsenceImport(result) {
- saveStorage();
- filterStudents();
- updateRecapBadges();
- if (document.getElementById('pageRecap') && !document.getElementById('pageRecap').classList.contains('hidden')) {
- renderCurrentRecapView();
- }
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- const ignoredInfo = result.ignoredCantineCount > 0
- ? `\n(${result.ignoredCantineCount} absence(s) cantine « midi » ignorée(s) selon vos réglages.)`
- : '';
-
- if (result.matchedEventsCount > 0) {
- alert(`Importation PRONOTE réussie !\n${result.matchedEventsCount} événement(s) ajouté(s) pour ${result.affectedStudentsCount} élève(s).${ignoredInfo}`);
- } else {
- alert(`Les anciennes données Vie Scolaire ont été effacées, mais aucun nouvel événement correspondant aux élèves enregistrés n'a été détecté.${ignoredInfo}`);
- }
- }
-
- // =========================================================
- // 13B. IMPORTATION DES ÉLÈVES (SANS ÉCRASER L'EXISTANT NI DOUBLONS)
- // =========================================================
- function importDataFile(event) {
- const file = event.target.files[0];
- if (!file) return;
-
- const reader = new FileReader();
- reader.onload = function(e) {
- try {
- const data = new Uint8Array(e.target.result);
- const workbook = XLSX.read(data, { type: 'array' });
- const firstSheetName = workbook.SheetNames[0];
- const worksheet = workbook.Sheets[firstSheetName];
- const jsonRows = XLSX.utils.sheet_to_json(worksheet, { defval: "" });
-
- if (!jsonRows || jsonRows.length === 0) {
- alert("Le fichier semble vide ou illisible.");
- return;
- }
-
- let addedCount = 0;
- let updatedCount = 0;
- let unchangedCount = 0;
- const existingKeys = new Map();
-
- students.forEach(s => {
- const key = `${normalizeNameForMatch(s.nom)}_${normalizeNameForMatch(s.prenom)}`;
- existingKeys.set(key, s);
- });
-
- jsonRows.forEach(row => {
- const keys = Object.keys(row);
- const getCol = (names) => {
- const foundKey = keys.find(k => names.some(n => k.toLowerCase().trim().includes(n.toLowerCase())));
- return foundKey ? String(row[foundKey]).trim() : "";
- };
-
- let nom = getCol(["nom"]);
- let prenom = getCol(["prénom", "prenom"]);
- 
- if (!nom && !prenom) {
- const fullName = getCol(["élève", "eleve", "identité"]);
- if (fullName) {
- const parts = fullName.split(/\s+/);
- nom = parts[0] || "";
- prenom = parts.slice(1).join(" ") || "";
- }
- }
-
- const classe = getCol(["classe", "division"]);
- if (!nom && !prenom) return;
-
- const matchKey = `${normalizeNameForMatch(nom)}_${normalizeNameForMatch(prenom)}`;
-
- const regimeRaw = getCol(["régime", "regime"]).toLowerCase();
- let regime = "Externe";
- if (regimeRaw.includes("demi") || regimeRaw.includes("dp") || regimeRaw.includes("cantine")) regime = "Demi-pensionnaire";
- else if (regimeRaw.includes("interne")) regime = "Interne";
-
- const authRaw = getCol(["sortie", "autorisation"]).toLowerCase();
- let autorisation = "Oui";
- if (authRaw.includes("non") || authRaw.includes("interdit") || authRaw === "0" || authRaw === "false") autorisation = "Non";
-
- const prof = getCol(["prof", "principal", "pp"]);
- const repere = getCol(["repère", "repere"]);
- const badge = getCol(["badge", "cantine", "carte"]);
-
- if (existingKeys.has(matchKey)) {
- const existingStudent = existingKeys.get(matchKey);
- let hasChanged = false;
-
- if (classe && existingStudent.classe !== classe) {
- existingStudent.classe = classe;
- hasChanged = true;
- }
- if (regimeRaw && existingStudent.regime !== regime) {
- existingStudent.regime = regime;
- if (regime === 'Demi-pensionnaire' && !existingStudent.badgeCantine) {
- existingStudent.badgeCantine = `CANTINE_${existingStudent.id.slice(0,8).toUpperCase()}`;
- }
- hasChanged = true;
- }
- if (authRaw && existingStudent.autorisationSortie !== autorisation) {
- existingStudent.autorisationSortie = autorisation;
- hasChanged = true;
- }
- if (prof && existingStudent.profPrincipal !== prof) {
- existingStudent.profPrincipal = prof;
- hasChanged = true;
- }
- if (repere && existingStudent.badgeRepere !== repere) {
- existingStudent.badgeRepere = repere;
- hasChanged = true;
- }
- if (badge && existingStudent.badgeCantine !== badge) {
- existingStudent.badgeCantine = badge;
- hasChanged = true;
- }
-
- if (hasChanged) updatedCount++;
- else unchangedCount++;
- return;
- }
-
- const newId = generateUUID();
- const createdStudent = {
- id: newId,
- nom: nom.toUpperCase(),
- prenom: prenom,
- classe: classe || "Non définie",
- regime: regime,
- autorisationSortie: autorisation,
- alerteCPE: false,
- docNonRendu: false,
- profPrincipal: prof,
- badgeRepere: repere,
- badgeCantine: badge || (regime === 'Demi-pensionnaire' ? `CANTINE_${newId.slice(0,8).toUpperCase()}` : ''),
- events: []
- };
-
- students.push(createdStudent);
- existingKeys.set(matchKey, createdStudent);
- addedCount++;
- });
 
  saveStorage();
  populateClassFilter();
  populateSettingsClassesUI();
- filterStudents();
+ closeModal('delete3emeModal');
+ closeModal('settingsModal');
+ showListPage();
+
+ if (document.getElementById('pageRecap') && !document.getElementById('pageRecap').classList.contains('hidden')) {
+ renderCurrentRecapView();
+ updateRecapBadges();
+ }
  if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
  renderBilanView();
  }
 
- const summaryParts = [];
- if (addedCount > 0) summaryParts.push(`• ${addedCount} nouvel(aux) élève(s) ajouté(s)`);
- if (updatedCount > 0) summaryParts.push(`• ${updatedCount} élève(s) existant(s) mis à jour (changement de classe / infos)`);
- if (unchangedCount > 0) summaryParts.push(`• ${unchangedCount} élève(s) déjà à jour ignoré(s)`);
+ alert(`${deletedCount} élève(s) de 3ème ont été supprimé(s) avec succès.`);
+ }
 
- if (addedCount > 0 || updatedCount > 0) {
- alert(`Importation terminée :\n${summaryParts.join('\n')}`);
- } else {
- alert(`Aucun nouvel élève ajouté et aucune modification détectée (${unchangedCount} élève(s) déjà présent(s)).`);
+ function openClearVieScolaireModal() {
+ document.getElementById('clearVieScolaireModal').classList.remove('hidden');
+ lucide.createIcons();
  }
- } catch (err) {
- alert("Erreur d'importation : " + err.message);
+
+ function executeClearVieScolaireData() {
+ students.forEach(s => {
+ s.events = [];
+ s.alerteCPE = false;
+ });
+ saveStorage();
+ closeModal('clearVieScolaireModal');
+ 
+ filterStudents();
+ updateRecapBadges();
+ renderCurrentRecapView();
+ 
+ if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
+ renderBilanView();
  }
- };
- reader.readAsArrayBuffer(file);
- event.target.value = '';
+ 
+ if (selectedStudentId) {
+ const student = students.find(s => s.id === selectedStudentId);
+ if (student) {
+ updateDetailCardBadgesAndToggles(student);
+ updateCounters(student);
+ renderHistoryTable(student);
+ }
+ }
+
+ alert("Toutes les données d'importation Vie Scolaire ont été effacées.");
+ }
+
+ function openResetModal() {
+ document.getElementById('resetDbModal').classList.remove('hidden');
+ }
+
+ function executeResetDb() {
+ students = [];
+ saveStorage();
+ populateClassFilter();
+ closeModal('resetDbModal');
+ showListPage();
+ alert("Base de données complètement vidée.");
  }
 
  // =========================================================
- // 14. EXPORTS (CSV, JSON & CARTES CANTINE PDF)
+ // 15. EXPORTATIONS AVANCÉES PDF & CSV & JSON & CARTES CANTINE
  // =========================================================
  function exportCanteenCardsJSON() {
  const canteenStudents = students.filter(s => s.regime === 'Demi-pensionnaire');
  if (canteenStudents.length === 0) {
- alert("Aucun élève demi-pensionnaire trouvé.");
+ alert("Aucun élève demi-pensionnaire (cantine) trouvé dans la base.");
  return;
  }
 
- const exportData = canteenStudents.map(s => ({
- id: s.id,
+ const cardsData = canteenStudents.map(s => ({
  nom: s.nom,
  prenom: s.prenom,
  classe: s.classe,
- regime: s.regime,
  badgeRepere: s.badgeRepere || '',
- badgeCantine: s.badgeCantine || `CANTINE_${s.id.slice(0,8).toUpperCase()}`
+ badgeCantine: s.badgeCantine || ''
  }));
 
- const dataStr = JSON.stringify(exportData, null, 2);
- shareOrDownloadFile(dataStr, `sauvegarde_cantine_qr_cartes_${new Date().toISOString().split('T')[0]}.json`, 'application/json');
+ const exportPayload = {
+ type: "VIESCOLAIRE_CANTINE_CARDS",
+ exportDate: new Date().toISOString(),
+ count: cardsData.length,
+ cards: cardsData
+ };
+
+ const dateStr = new Date().toISOString().split('T')[0];
+ const jsonStr = JSON.stringify(exportPayload, null, 2);
+ shareOrDownloadFile(jsonStr, `Sauvegarde_Cartes_Cantine_${dateStr}.json`, 'application/json');
  }
 
  function triggerCanteenCardsImport() {
@@ -5331,29 +4914,40 @@
  const reader = new FileReader();
  reader.onload = function(e) {
  try {
- const importedCards = JSON.parse(e.target.result);
- if (!Array.isArray(importedCards)) throw new Error("Format JSON invalide.");
+ const parsed = JSON.parse(e.target.result);
+ const cardsList = Array.isArray(parsed) ? parsed : (parsed.cards || []);
+
+ if (!Array.isArray(cardsList) || cardsList.length === 0) {
+ alert("Fichier de sauvegarde des cartes cantine vide ou invalide.");
+ return;
+ }
 
  let updatedCount = 0;
- importedCards.forEach(card => {
- let st = students.find(s => s.id === card.id);
- if (!st && card.nom && card.prenom) {
- st = detectStudentInText(`${card.nom} ${card.prenom}`);
- }
- if (st) {
- st.regime = 'Demi-pensionnaire';
- if (card.badgeRepere !== undefined) st.badgeRepere = card.badgeRepere;
- if (card.badgeCantine !== undefined) st.badgeCantine = card.badgeCantine;
+
+ cardsList.forEach(card => {
+ if (!card.nom || !card.prenom) return;
+ const targetNom = normalizeNameForMatch(card.nom);
+ const targetPrenom = normalizeNameForMatch(card.prenom);
+
+ const existing = students.find(s => 
+ normalizeNameForMatch(s.nom) === targetNom && 
+ normalizeNameForMatch(s.prenom) === targetPrenom
+ );
+
+ if (existing) {
+ existing.regime = 'Demi-pensionnaire';
+ if (card.badgeCantine !== undefined) existing.badgeCantine = card.badgeCantine;
+ if (card.badgeRepere !== undefined) existing.badgeRepere = card.badgeRepere;
  updatedCount++;
  }
  });
 
  saveStorage();
+ populateClassFilter();
  filterStudents();
- if (selectedStudentId) openStudentDetail(selectedStudentId);
- alert(`Importation cantine réussie : ${updatedCount} élève(s) mis à jour.`);
+ alert(`Importation Cantine réussie : ${updatedCount} élève(s) demi-pensionnaire(s) mis à jour avec leurs numéros de cartes et QR codes.`);
  } catch (err) {
- alert("Erreur lecture fichier JSON cantine : " + err.message);
+ alert("Erreur lors de la lecture du fichier de sauvegarde cantine.");
  }
  };
  reader.readAsText(file);
@@ -5361,8 +4955,9 @@
  }
 
  function exportJSON() {
- const dataStr = JSON.stringify(students, null, 2);
- shareOrDownloadFile(dataStr, `viescolaire_backup_${new Date().toISOString().split('T')[0]}.json`, 'application/json');
+ const dateStr = new Date().toISOString().split('T')[0];
+ const jsonStr = JSON.stringify(students, null, 2);
+ shareOrDownloadFile(jsonStr, `VieScolaire_Sauvegarde_${dateStr}.json`, 'application/json');
  }
 
  function triggerJsonImport() {
@@ -5376,20 +4971,23 @@
  const reader = new FileReader();
  reader.onload = function(e) {
  try {
- const imported = JSON.parse(e.target.result);
- if (Array.isArray(imported)) {
- students = imported;
+ const importedData = JSON.parse(e.target.result);
+ if (Array.isArray(importedData)) {
+ students = importedData;
+ students.forEach(s => {
+ if (s.alerteCPE === undefined) s.alerteCPE = false;
+ if (s.docNonRendu === undefined) s.docNonRendu = false;
+ });
+ updateAutoCpeAlerts();
  saveStorage();
  populateClassFilter();
- populateSettingsClassesUI();
  filterStudents();
- if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
- renderBilanView();
- }
- alert("Restauration JSON réussie !");
+ alert(`Sauvegarde importée avec succès (${students.length} élèves).`);
+ } else {
+ alert("Format de fichier JSON invalide.");
  }
  } catch (err) {
- alert("Fichier JSON invalide.");
+ alert("Erreur lors de la lecture du fichier JSON.");
  }
  };
  reader.readAsText(file);
@@ -5398,149 +4996,226 @@
 
  function exportGlobalCSV() {
  if (students.length === 0) {
- alert("Aucun élève dans la base.");
+ alert("Aucun élève à exporter.");
  return;
  }
 
- const headers = ["Nom", "Prénom", "Classe", "Régime", "Autorisation Sortie", "Alerte CPE", "Document non rendu", "Prof Principal", "Carte Repère", "Badge Cantine", "Retards", "Absences", "Heures Retenue", "Emploi du temps bloqué", "Exclusion de cours", "Motif non encore connu"];
- const rows = students.map(s => {
+ let csv = "\uFEFF";
+ csv += "Nom;Prenom;Classe;Regime;Autorisation_Sortie;Alerte_CPE;Doc_Non_Rendu;Carte_Repere;Badge_Cantine;Professeur_Principal;Retards;Absences;Sans_Motif;Heures_Retenue;Emploi_Temps_Bloque;Exclusion_Cours;Oublis_Carnet\n";
+
+ students.forEach(s => {
+ const events = s.events || [];
+ const retards = events.filter(e => e.type === 'retard').length;
+ const absences = events.filter(e => e.type === 'absence').length;
+ const sansMotifCount = countUnjustifiedAbsences(s);
+ const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
+ const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
+ const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
+ const carnets = events.filter(e => e.type === 'carnet').length;
+ const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
+
+ csv += `"${s.nom}";"${s.prenom}";"${s.classe}";"${s.regime}";"${s.autorisationSortie}";"${s.alerteCPE ? 'Oui' : 'Non'}";"${s.docNonRendu ? 'Oui' : 'Non'}";"${s.badgeRepere || ''}";"${s.badgeCantine || ''}";"${s.profPrincipal || ''}";${retards};${absences};${sansMotifCount};${formattedRetenues};${emploiBloque};${exclusion};${carnets}\n`;
+ });
+
+ const dateStr = new Date().toISOString().split('T')[0];
+ shareOrDownloadFile(csv, `Export_VieScolaire_${dateStr}.csv`, 'text/csv;charset=utf-8;');
+ }
+
+ function renderUnjustifiedAbsencesPagesOnDoc(doc, targetStudents, subtitleText) {
+ const todayStr = new Date().toLocaleDateString('fr-FR');
+ let pagesCount = 0;
+
+ targetStudents.forEach(s => {
+ const rawEvents = getUnjustifiedUnknownReasonAbsences(s);
+ if (rawEvents.length === 0) return;
+
+ rawEvents.sort((a, b) => {
+ const dA = extractDateFromText(a.motif) || a.date;
+ const dB = extractDateFromText(b.motif) || b.date;
+ return new Date(dA) - new Date(dB);
+ });
+
+ if (pagesCount > 0) doc.addPage();
+ pagesCount++;
+
+ doc.setFillColor(185, 28, 28);
+ doc.rect(0, 0, 210, 32, 'F');
+ doc.setTextColor(255, 255, 255);
+ doc.setFontSize(15);
+ doc.setFont("helvetica", "bold");
+ doc.text("RELEVÉ D'ABSENCES SANS MOTIF (À RÉGULARISER)", 14, 14);
+ doc.setFontSize(9.5);
+ doc.setFont("helvetica", "normal");
+ doc.text(`${subtitleText} — Généré le ${todayStr}`, 14, 22);
+ doc.text(`Feuille ${pagesCount}`, 196, 22, { align: "right" });
+
+ doc.setFillColor(254, 242, 242);
+ doc.setDrawColor(252, 165, 165);
+ doc.roundedRect(14, 38, 182, 26, 2, 2, 'FD');
+
+ doc.setTextColor(15, 23, 42);
+ doc.setFontSize(13);
+ doc.setFont("helvetica", "bold");
+ doc.text(`${(s.nom || '').toUpperCase()} ${s.prenom || ''}`, 18, 47);
+
+ doc.setFontSize(10);
+ doc.setFont("helvetica", "normal");
+ doc.text(`Classe : ${s.classe || '--'}   |   Régime : ${s.regime || '--'}   |   Prof. Principal : ${s.profPrincipal || 'Non renseigné'}`, 18, 54);
+
+ doc.setTextColor(185, 28, 28);
+ doc.setFont("helvetica", "bold");
+ doc.text(`Total absences sans motif (Motif non encore connu) : ${rawEvents.length}`, 18, 61);
+
+ const tableData = rawEvents.map((e, idx) => {
+ const dateStr = extractDateFromText(e.motif) || e.date;
+ const parsedDate = new Date(dateStr);
+ const formattedDate = !isNaN(parsedDate.getTime())
+ ? parsedDate.toLocaleString('fr-FR', { weekday: 'short', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
+ : (e.date || '--');
+
+ return [
+ String(idx + 1),
+ formattedDate,
+ e.importDetails || e.motif || 'Motif non encore connu',
+ 'Non réglée'
+ ];
+ });
+
+ doc.autoTable({
+ startY: 70,
+ head: [['#', 'Date & Créneau', 'Détail PRONOTE / Motif enregistré', 'Statut']],
+ body: tableData,
+ theme: 'grid',
+ headStyles: { fillColor: [185, 28, 28], fontSize: 9.5, textColor: [255, 255, 255] },
+ styles: { fontSize: 9, cellPadding: 3, overflow: 'linebreak' },
+ columnStyles: {
+ 0: { cellWidth: 10, halign: 'center', fontStyle: 'bold' },
+ 1: { cellWidth: 44, fontStyle: 'bold' },
+ 2: { cellWidth: 104 },
+ 3: { cellWidth: 24, halign: 'center', textColor: [185, 28, 28], fontStyle: 'bold' }
+ }
+ });
+
+ const finalY = (doc.lastAutoTable && doc.lastAutoTable.finalY) ? doc.lastAutoTable.finalY + 12 : 140;
+ if (finalY < 255) {
+ doc.setDrawColor(203, 213, 225);
+ doc.setFillColor(248, 250, 252);
+ doc.roundedRect(14, finalY, 182, 28, 2, 2, 'FD');
+ doc.setTextColor(71, 85, 105);
+ doc.setFontSize(9);
+ doc.setFont("helvetica", "bold");
+ doc.text("CADRE RÉSERVÉ À LA VIE SCOLAIRE / FAMILLE :", 18, finalY + 7);
+ doc.setFont("helvetica", "normal");
+ doc.text("Motif fourni : ______________________________________________________________________", 18, finalY + 15);
+ doc.text("Date de régularisation : ____/____/202__       Signature CPE / Responsable :", 18, finalY + 23);
+ }
+ });
+
+ return pagesCount;
+ }
+
+ function exportSingleStudentUnjustifiedAbsencesPDF() {
+ if (!selectedStudentId) return;
+ const student = students.find(s => s.id === selectedStudentId);
+ if (!student) return;
+
+ const rawEvents = getUnjustifiedUnknownReasonAbsences(student);
+ if (rawEvents.length === 0) {
+ alert(`Aucune absence sans motif (« Motif non encore connu ») enregistrée pour ${student.nom} ${student.prenom}.`);
+ return;
+ }
+
+ const { jsPDF } = window.jspdf;
+ const doc = new jsPDF();
+ renderUnjustifiedAbsencesPagesOnDoc(doc, [student], `Fiche individuelle — Classe ${student.classe || ''}`);
+
+ const dateStr = new Date().toISOString().split('T')[0];
+ const cleanName = `${student.nom}_${student.prenom}`.replace(/[^a-zA-Z0-9_-]/g, '_');
+ doc.save(`Sans_Motif_${cleanName}_${dateStr}.pdf`);
+ }
+
+ function exportUnjustifiedAbsencesPDF() {
+ updateAutoCpeAlerts();
+ const selectedClass = document.getElementById('classFilter') ? document.getElementById('classFilter').value : '';
+ const scopeStudents = selectedClass
+ ? students.filter(s => s.classe === selectedClass)
+ : students;
+
+ const sortedStudents = [...scopeStudents].sort((a, b) => {
+ const clsCmp = (a.classe || '').localeCompare(b.classe || '', 'fr', { numeric: true });
+ if (clsCmp !== 0) return clsCmp;
+ return (a.nom || '').localeCompare(b.nom || '');
+ });
+
+ const { jsPDF } = window.jspdf;
+ const doc = new jsPDF();
+ const subtitle = selectedClass ? `Classe : ${selectedClass}` : 'Toutes les classes';
+ const totalPages = renderUnjustifiedAbsencesPagesOnDoc(doc, sortedStudents, subtitle);
+
+ if (totalPages === 0) {
+ alert("Aucun élève ne possède d'absence avec la mention « Motif non encore connu » dans cette sélection.");
+ return;
+ }
+
+ const dateStr = new Date().toISOString().split('T')[0];
+ const classSlug = selectedClass ? selectedClass.replace(/[^a-zA-Z0-9_-]/g, '_') : 'Toutes_Classes';
+ doc.save(`Sans_Motif_${classSlug}_${dateStr}.pdf`);
+ }
+
+ function exportCpeAlertPDF() {
+ updateAutoCpeAlerts();
+ const cpeStudents = students.filter(s => !!s.alerteCPE);
+ if (cpeStudents.length === 0) {
+ alert("Aucun élève n'a actuellement le bouton Alerte CPE activé.");
+ return;
+ }
+
+ const { jsPDF } = window.jspdf;
+ const doc = new jsPDF();
+ const todayStr = new Date().toLocaleDateString('fr-FR');
+
+ doc.setFillColor(225, 29, 72);
+ doc.rect(0, 0, 210, 32, 'F');
+ doc.setTextColor(255, 255, 255);
+ doc.setFontSize(16);
+ doc.setFont("helvetica", "bold");
+ doc.text("VIESCOLAIRE PRO - LISTE ALERTE CPE", 14, 15);
+ doc.setFontSize(10);
+ doc.setFont("helvetica", "normal");
+ doc.text(`Élèves signalés pour suivi CPE — Exporté le ${todayStr}`, 14, 24);
+
+ const tableData = cpeStudents.map(s => {
  const events = s.events || [];
  const retards = events.filter(e => e.type === 'retard').length;
  const absences = events.filter(e => e.type === 'absence').length;
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const motifNonConnu = getUnjustifiedUnknownReasonAbsences(s).length;
+ const sansMotifCount = countUnjustifiedAbsences(s);
  const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
+ const thresholdInfo = getExceededThresholdsInfo(s);
+ const raisonAlerte = thresholdInfo.hasExceeded ? thresholdInfo.summaryText : 'Signalement manuel CPE';
 
  return [
- `"${s.nom || ''}"`,
- `"${s.prenom || ''}"`,
- `"${s.classe || ''}"`,
- `"${s.regime || ''}"`,
- `"${s.autorisationSortie || 'Oui'}"`,
- `"${s.alerteCPE ? 'Oui' : 'Non'}"`,
- `"${s.docNonRendu ? 'Oui' : 'Non'}"`,
- `"${s.profPrincipal || ''}"`,
- `"${s.badgeRepere || ''}"`,
- `"${s.badgeCantine || ''}"`,
- retards,
- absences,
- formattedRetenues,
- emploiBloque,
- exclusion,
- motifNonConnu
- ].join(";");
+ `${s.nom.toUpperCase()} ${s.prenom}`,
+ s.classe,
+ raisonAlerte,
+ `${retards}R / ${absences}A / ${formattedRetenues}h / ${sansMotifCount} SM / ${emploiBloque}EDT / ${exclusion}Ex`,
+ s.docNonRendu ? 'DOC NON RENDU' : 'OK'
+ ];
  });
 
- const csvContent = "\uFEFF" + [headers.join(";"), ...rows].join("\n");
- shareOrDownloadFile(csvContent, `export_viescolaire_${new Date().toISOString().split('T')[0]}.csv`, 'text/csv;charset=utf-8;');
- }
-
- // =========================================================
- // 15. EXPORTS PDF (A4 CARTE CANTINE, FICHE ÉLÈVE, ALERTE CPE, MOTIF NON CONNU)
- // =========================================================
- function exportCanteenCardPDF() {
- if (!selectedStudentId) return;
- const student = students.find(s => s.id === selectedStudentId);
- if (!student) return;
-
- const { jsPDF } = window.jspdf;
- const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
-
- const cardW = 85.6;
- const cardH = 53.98;
- const startX = (210 - cardW) / 2;
- const startY = 35;
-
- doc.setFontSize(14);
- doc.setTextColor(30, 41, 59);
- doc.setFont("helvetica", "bold");
- doc.text("CARTE CANTINE SCOLAIRE - FORMAT STANDARD (85.6 x 54 mm)", 105, 20, { align: "center" });
-
- doc.setFontSize(9);
- doc.setTextColor(100, 116, 139);
- doc.setFont("helvetica", "normal");
- doc.text("Découpez le long des pointillés ci-dessous", 105, 27, { align: "center" });
-
- doc.setDrawColor(148, 163, 184);
- doc.setLineDashPattern([2, 2], 0);
- doc.roundedRect(startX - 2, startY - 2, cardW + 4, cardH + 4, 4, 4, 'S');
- doc.setLineDashPattern([], 0);
-
- doc.setFillColor(248, 250, 252);
- doc.setDrawColor(30, 27, 75);
- doc.setLineWidth(0.5);
- doc.roundedRect(startX, startY, cardW, cardH, 3.2, 3.2, 'FD');
-
- doc.setFillColor(30, 27, 75);
- doc.roundedRect(startX, startY, cardW, 12, 3.2, 3.2, 'F');
- doc.rect(startX, startY + 6, cardW, 6, 'F');
-
- doc.setTextColor(255, 255, 255);
- doc.setFontSize(9.5);
- doc.setFont("helvetica", "bold");
- doc.text("CARTE DE RESTAURATION", startX + 4, startY + 7.5);
- doc.setFontSize(7.5);
- doc.setTextColor(165, 180, 252);
- doc.text("VIE SCOLAIRE", startX + cardW - 4, startY + 7.5, { align: "right" });
-
- doc.setTextColor(15, 23, 42);
- doc.setFontSize(11);
- doc.setFont("helvetica", "bold");
- doc.text(`${(student.nom || '').toUpperCase()}`, startX + 4, startY + 19);
- doc.setFontSize(10);
- doc.setFont("helvetica", "normal");
- doc.text(`${student.prenom || ''}`, startX + 4, startY + 24.5);
-
- doc.setFillColor(224, 231, 255);
- doc.roundedRect(startX + 4, startY + 27.5, 22, 5.5, 1.5, 1.5, 'F');
- doc.setTextColor(49, 46, 129);
- doc.setFontSize(8.5);
- doc.setFont("helvetica", "bold");
- doc.text(`${student.classe || 'N/A'}`, startX + 15, startY + 31.3, { align: "center" });
-
- const badgeCode = student.badgeCantine || `CANTINE_${student.id.slice(0,8).toUpperCase()}`;
- doc.setTextColor(100, 116, 139);
- doc.setFontSize(7);
- doc.setFont("helvetica", "normal");
- doc.text("N° Badge Cantine :", startX + 4, startY + 38.5);
- doc.setTextColor(15, 23, 42);
- doc.setFontSize(8.5);
- doc.setFont("courier", "bold");
- doc.text(badgeCode, startX + 4, startY + 42.5);
-
- if (student.badgeRepere) {
- doc.setTextColor(5, 150, 105);
- doc.setFont("helvetica", "bold");
- doc.setFontSize(7.5);
- doc.text(`Carte Repère : ${student.badgeRepere}`, startX + 4, startY + 48);
- }
-
- const hiddenQrContainer = document.getElementById('pdfQrHiddenContainer');
- hiddenQrContainer.innerHTML = '';
- new QRCode(hiddenQrContainer, {
- text: badgeCode,
- width: 140,
- height: 140,
- colorDark: "#0f172a",
- colorLight: "#ffffff",
- correctLevel: QRCode.CorrectLevel.H
+ doc.autoTable({
+ startY: 40,
+ head: [['Élève', 'Classe', 'Raison / Seuils Dépassés', 'Compteurs (R/A/Ret/SM/EDT/Ex)', 'Documents']],
+ body: tableData,
+ theme: 'grid',
+ headStyles: { fillColor: [225, 29, 72], fontSize: 8.5 },
+ styles: { fontSize: 8, cellPadding: 2.5 }
  });
 
- setTimeout(() => {
- const qrCanvas = hiddenQrContainer.querySelector('canvas');
- if (qrCanvas) {
- const qrDataUrl = qrCanvas.toDataURL('image/png');
- doc.setFillColor(255, 255, 255);
- doc.setDrawColor(203, 213, 225);
- doc.roundedRect(startX + cardW - 29, startY + 15.5, 25, 25, 1.5, 1.5, 'FD');
- doc.addImage(qrDataUrl, 'PNG', startX + cardW - 28, startY + 16.5, 23, 23);
- }
-
- const pdfBlob = doc.output('blob');
- shareOrDownloadFile(pdfBlob, `Carte_Cantine_${student.nom}_${student.prenom}.pdf`, 'application/pdf');
- }, 150);
+ const dateStr = new Date().toISOString().split('T')[0];
+ doc.save(`Alerte_CPE_${dateStr}.pdf`);
  }
 
  function exportStudentPDF() {
@@ -5550,47 +5225,7 @@
 
  const { jsPDF } = window.jspdf;
  const doc = new jsPDF();
-
- doc.setFillColor(30, 27, 75);
- doc.rect(0, 0, 210, 32, 'F');
- doc.setTextColor(255, 255, 255);
- doc.setFontSize(18);
- doc.setFont("helvetica", "bold");
- doc.text("FICHE INDIVIDUELLE VIE SCOLAIRE", 14, 15);
- 
- doc.setFontSize(10);
- doc.setFont("helvetica", "normal");
- doc.text(`Éditée le : ${new Date().toLocaleDateString('fr-FR')}`, 14, 24);
-
- doc.setTextColor(15, 23, 42);
- doc.setFontSize(13);
- doc.setFont("helvetica", "bold");
- doc.text(`${(student.nom || '').toUpperCase()} ${student.prenom}`, 14, 44);
- 
- doc.setFontSize(10);
- doc.setFont("helvetica", "normal");
- doc.text(`Classe : ${student.classe} | Régime : ${student.regime}`, 14, 51);
- doc.text(`Professeur Principal : ${student.profPrincipal || 'Non renseigné'} | Sortie : ${student.autorisationSortie}`, 14, 57);
- 
- if (student.alerteCPE) {
- doc.setTextColor(225, 29, 72);
- doc.setFont("helvetica", "bold");
- doc.text("ALERTE CPE ACTIVÉE", 14, 63);
- doc.setTextColor(15, 23, 42);
- }
-
- const thresholdInfo = getExceededThresholdsInfo(student);
- let yOffset = student.alerteCPE ? 70 : 65;
-
- if (thresholdInfo.hasExceeded) {
- doc.setFillColor(254, 226, 226);
- doc.rect(14, yOffset - 4, 182, 12, 'F');
- doc.setTextColor(153, 27, 27);
- doc.setFontSize(9);
- doc.setFont("helvetica", "bold");
- doc.text(`Raison / Seuils dépassés : ${thresholdInfo.summaryText}`, 16, yOffset + 3);
- yOffset += 15;
- }
+ const todayStr = new Date().toLocaleDateString('fr-FR');
 
  const events = student.events || [];
  const retards = events.filter(e => e.type === 'retard').length;
@@ -5598,214 +5233,230 @@
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const motifNonConnu = getUnjustifiedUnknownReasonAbsences(student).length;
+ const sansMotifCount = countUnjustifiedAbsences(student);
  const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
+ const thresholdInfo = getExceededThresholdsInfo(student);
 
- doc.autoTable({
- startY: yOffset,
- head: [['Retards', 'Absences', 'Retenues', 'EDT Bloqué', 'Exclusions', 'Motif non connu']],
- body: [[retards, absences, `${formattedRetenues} h`, emploiBloque, exclusion, motifNonConnu]],
- theme: 'grid',
- headStyles: { fillColor: [79, 70, 229], halign: 'center' },
- bodyStyles: { halign: 'center', fontStyle: 'bold', fontSize: 11 }
- });
-
- const sortedEvents = events.slice().sort((a,b) => new Date(b.date) - new Date(a.date));
- const tableRows = sortedEvents.map(ev => {
- const parsedDate = new Date(extractDateFromText(ev.motif) || ev.date);
- const dStr = !isNaN(parsedDate.getTime()) ? parsedDate.toLocaleDateString('fr-FR') : ev.date;
- return [dStr, ev.type.toUpperCase(), ev.justified || '-', ev.motif || '-'];
- });
-
- doc.autoTable({
- startY: doc.lastAutoTable.finalY + 10,
- head: [['Date', 'Événement', 'Justifié', 'Motif / Détails']],
- body: tableRows.length > 0 ? tableRows : [['-', 'Aucun événement enregistré', '-', '-']],
- theme: 'striped',
- headStyles: { fillColor: [30, 41, 59] },
- styles: { fontSize: 9 }
- });
-
- const pdfBlob = doc.output('blob');
- shareOrDownloadFile(pdfBlob, `Fiche_${student.nom}_${student.prenom}.pdf`, 'application/pdf');
- }
-
- function exportCpeAlertPDF() {
- updateAutoCpeAlerts();
- const cpeStudents = students.filter(s => !!s.alerteCPE);
-
- if (cpeStudents.length === 0) {
- alert("Aucun élève n'a d'alerte CPE active.");
- return;
- }
-
- const { jsPDF } = window.jspdf;
- const doc = new jsPDF({ orientation: 'landscape' });
-
- doc.setFillColor(190, 18, 60);
- doc.rect(0, 0, 297, 25, 'F');
+ doc.setFillColor(15, 23, 42);
+ doc.rect(0, 0, 210, 32, 'F');
  doc.setTextColor(255, 255, 255);
  doc.setFontSize(16);
  doc.setFont("helvetica", "bold");
- doc.text("LISTE DES ÉLÈVES SOUS ALERTE CPE", 14, 15);
+ doc.text("FICHE INDIVIDUELLE DE VIE SCOLAIRE", 14, 15);
  doc.setFontSize(10);
  doc.setFont("helvetica", "normal");
- doc.text(`Éditée le : ${new Date().toLocaleDateString('fr-FR')} | Total : ${cpeStudents.length} élève(s)`, 283, 15, { align: "right" });
-
- const bodyRows = cpeStudents.map(s => {
- const events = s.events || [];
- const retards = events.filter(e => e.type === 'retard').length;
- const absences = events.filter(e => e.type === 'absence').length;
- const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
- const motifNonConnu = getUnjustifiedUnknownReasonAbsences(s).length;
- const thresholdInfo = getExceededThresholdsInfo(s);
-
- return [
- `${(s.nom || '').toUpperCase()} ${s.prenom}`,
- s.classe || '',
- s.regime || '',
- s.autorisationSortie || 'Oui',
- retards,
- absences,
- motifNonConnu,
- `${Number.isInteger(retenues) ? retenues : retenues.toFixed(1)}h`,
- thresholdInfo.summaryText || 'Alerte manuelle'
- ];
- });
-
- doc.autoTable({
- startY: 32,
- head: [['Nom & Prénom', 'Classe', 'Régime', 'Sortie', 'Retards', 'Abs.', 'Motif inconnu', 'Colles', 'Motif Alerte / Seuils']],
- body: bodyRows,
- theme: 'grid',
- headStyles: { fillColor: [159, 18, 57], fontSize: 9 },
- styles: { fontSize: 8.5, cellPadding: 2.5 },
- columnStyles: {
- 4: { halign: 'center' },
- 5: { halign: 'center' },
- 6: { halign: 'center', fontStyle: 'bold', textColor: [185, 28, 28] },
- 7: { halign: 'center' }
- }
- });
-
- const pdfBlob = doc.output('blob');
- shareOrDownloadFile(pdfBlob, `Alerte_CPE_${new Date().toISOString().split('T')[0]}.pdf`, 'application/pdf');
- }
-
- function exportUnjustifiedAbsencesPDF(targetStudentsList = null, customScopeTitle = null) {
- const sourceStudents = Array.isArray(targetStudentsList) ? targetStudentsList : students;
-
- const studentsWithUnknownUnjustified = sourceStudents.map(s => {
- const matchingEvents = getUnjustifiedUnknownReasonAbsences(s).sort((a, b) => {
- const dA = new Date(extractDateFromText(a.motif) || a.date || 0);
- const dB = new Date(extractDateFromText(b.motif) || b.date || 0);
- return dB - dA;
- });
- return { student: s, events: matchingEvents };
- }).filter(item => item.events.length > 0);
-
- if (studentsWithUnknownUnjustified.length === 0) {
- alert("Aucune absence avec la mention « Motif non encore connu » trouvée pour cette sélection.");
- return;
- }
-
- const { jsPDF } = window.jspdf;
- const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
- const dateEdition = new Date().toLocaleDateString('fr-FR');
-
- studentsWithUnknownUnjustified.forEach((entry, index) => {
- if (index > 0) doc.addPage();
- const s = entry.student;
- const evs = entry.events;
-
- doc.setFillColor(185, 28, 28);
- doc.rect(0, 0, 210, 28, 'F');
- doc.setTextColor(255, 255, 255);
- doc.setFontSize(14);
- doc.setFont("helvetica", "bold");
- doc.text("MOTIF NON ENCORE CONNU — RELEVÉ INDIVIDUEL", 14, 13);
-
- doc.setFontSize(9.5);
- doc.setFont("helvetica", "normal");
- doc.text(`Édité le : ${dateEdition} | Feuille ${index + 1} / ${studentsWithUnknownUnjustified.length}`, 14, 21);
- if (customScopeTitle) {
- doc.text(customScopeTitle, 196, 21, { align: "right" });
- }
-
- doc.setFillColor(254, 242, 242);
- doc.setDrawColor(252, 165, 165);
- doc.roundedRect(14, 34, 182, 26, 2, 2, 'FD');
+ doc.text(`Générée le ${todayStr} — VieScolaire Pro`, 14, 24);
 
  doc.setTextColor(15, 23, 42);
- doc.setFontSize(13);
+ doc.setFontSize(14);
  doc.setFont("helvetica", "bold");
- doc.text(`${(s.nom || '').toUpperCase()} ${s.prenom || ''}`, 18, 43);
-
+ doc.text(`${student.nom.toUpperCase()} ${student.prenom}`, 14, 44);
  doc.setFontSize(10);
  doc.setFont("helvetica", "normal");
- doc.setTextColor(51, 65, 85);
- doc.text(`Classe : ${s.classe || 'Non définie'}   |   Régime : ${s.regime || '-'}   |   Sortie : ${s.autorisationSortie || 'Oui'}`, 18, 50);
- doc.text(`Professeur Principal : ${s.profPrincipal || 'Non renseigné'}`, 18, 56);
-
- doc.setTextColor(185, 28, 28);
+ doc.text(`Classe : ${student.classe}   |   Régime : ${student.regime}   |   Autorisation de sortie : ${student.autorisationSortie}`, 14, 51);
+ doc.text(`Professeur Principal : ${student.profPrincipal || 'Non renseigné'}`, 14, 57);
+ 
+ let alertStatusText = `Alerte CPE : ${student.alerteCPE ? 'OUI' : 'Non'}   |   Document non rendu : ${student.docNonRendu ? 'OUI' : 'Non'}`;
+ if (thresholdInfo.hasExceeded) {
+ alertStatusText += `   |   Seuils : ${thresholdInfo.summaryText}`;
+ }
  doc.setFont("helvetica", "bold");
- doc.setFontSize(11);
- doc.text(`Total absences « Motif non encore connu » : ${evs.length}`, 14, 70);
+ doc.text(alertStatusText, 14, 63);
 
- const rows = evs.map((ev, idx) => {
- const rawDate = extractDateFromText(ev.motif) || ev.date;
- const parsedDate = new Date(rawDate);
- const dateStr = !isNaN(parsedDate.getTime())
- ? parsedDate.toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
- : (ev.date || '--');
- return [
- idx + 1,
- dateStr,
- ev.motif || 'Motif non encore connu'
- ];
+ doc.autoTable({
+ startY: 69,
+ head: [['Retards', 'Absences', 'Heures Retenue', 'Emploi du temps bloqué', 'Exclusion de cours', 'Sans motif']],
+ body: [[retards, absences, `${formattedRetenues} h`, emploiBloque, exclusion, sansMotifCount]],
+ theme: 'grid',
+ headStyles: { fillColor: [79, 70, 229], halign: 'center', fontSize: 8 },
+ bodyStyles: { halign: 'center', fontSize: 10, fontStyle: 'bold' }
+ });
+
+ const canvas = document.getElementById('pdfChartCanvas');
+ const ctx = canvas.getContext('2d');
+ if (pdfChartInstance) pdfChartInstance.destroy();
+
+ pdfChartInstance = new Chart(ctx, {
+ type: 'bar',
+ data: {
+ labels: ['Retards', 'Absences', 'Retenues (h)', 'EDT Bloqué', 'Exclusion', 'Sans motif'],
+ datasets: [{
+ label: 'Compteurs Vie Scolaire',
+ data: [retards, absences, retenues, emploiBloque, exclusion, sansMotifCount],
+ backgroundColor: ['#f59e0b', '#e11d48', '#9333ea', '#d97706', '#be123c', '#b91c1c'],
+ borderRadius: 6
+ }]
+ },
+ options: {
+ animation: false,
+ responsive: false,
+ plugins: { legend: { display: false } },
+ scales: { y: { beginAtZero: true, ticks: { stepSize: 1, font: { size: 16 } } }, x: { ticks: { font: { size: 14, weight: 'bold' } } } }
+ }
+ });
+
+ const chartImgData = canvas.toDataURL('image/png');
+ doc.addImage(chartImgData, 'PNG', 14, doc.lastAutoTable.finalY + 8, 180, 75);
+
+ const sortedEvents = (student.events || []).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+ if (sortedEvents.length > 0) {
+ const histData = sortedEvents.map(ev => {
+ const dStr = extractDateFromText(ev.motif) || ev.date;
+ const parsedD = new Date(dStr);
+ const fDate = !isNaN(parsedD.getTime()) ? parsedD.toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : ev.date;
+ const isReg = ev.justified === 'Oui' ? 'Réglée' : 'Non réglée';
+ return [fDate, ev.type.toUpperCase(), (ev.type === 'absence' || ev.type === 'retard' || ev.type === 'abs_injustifiee') ? isReg : '--', ev.importDetails || ev.motif || '-'];
  });
 
  doc.autoTable({
- startY: 75,
- head: [['N°', 'Date & Heure', 'Motif / Détail PRONOTE']],
- body: rows,
- theme: 'grid',
- headStyles: { fillColor: [185, 28, 28], textColor: [255, 255, 255], fontSize: 9.5 },
- styles: { fontSize: 9, cellPadding: 3 },
- columnStyles: {
- 0: { halign: 'center', cellWidth: 14, fontStyle: 'bold' },
- 1: { cellWidth: 42, fontStyle: 'bold' }
- }
+ startY: doc.lastAutoTable.finalY + 88,
+ head: [['Date & Heure', 'Événement', 'Statut', 'Motif / Commentaire']],
+ body: histData,
+ theme: 'striped',
+ headStyles: { fillColor: [15, 23, 42], fontSize: 9 },
+ styles: { fontSize: 8.5, cellPadding: 2.5 }
  });
-
- const finalY = Math.min(doc.lastAutoTable.finalY + 14, 255);
- doc.setDrawColor(203, 213, 225);
- doc.roundedRect(14, finalY, 182, 26, 2, 2, 'S');
- doc.setFontSize(9);
- doc.setTextColor(71, 85, 105);
- doc.setFont("helvetica", "bold");
- doc.text("Suivi Vie Scolaire / Justificatif reçu :", 18, finalY + 7);
- doc.setFont("helvetica", "normal");
- doc.text("Date de régularisation : ____ / ____ / 202__        Signature CPE / AED :", 18, finalY + 18);
- });
-
- const fileSuffix = studentsWithUnknownUnjustified.length === 1
- ? `${studentsWithUnknownUnjustified[0].student.nom}_${studentsWithUnknownUnjustified[0].student.prenom}`
- : new Date().toISOString().split('T')[0];
-
- const pdfBlob = doc.output('blob');
- shareOrDownloadFile(pdfBlob, `Motif_Non_Encore_Connu_${fileSuffix}.pdf`, 'application/pdf');
  }
 
- function exportSingleStudentUnjustifiedAbsencesPDF() {
+ doc.save(`Fiche_${student.nom}_${student.prenom}.pdf`);
+ }
+
+ function exportCanteenCardPDF() {
  if (!selectedStudentId) return;
  const student = students.find(s => s.id === selectedStudentId);
  if (!student) return;
- exportUnjustifiedAbsencesPDF([student], `Élève : ${student.nom} ${student.prenom}`);
+
+ const { jsPDF } = window.jspdf;
+ const doc = new jsPDF({
+ orientation: 'portrait',
+ unit: 'mm',
+ format: 'a4'
+ });
+
+ const badgeCode = student.badgeCantine && student.badgeCantine.trim() !== ''
+ ? student.badgeCantine.trim()
+ : `ELEVE:${student.nom.toUpperCase()}_${student.prenom}_${student.classe}`;
+
+ const hiddenContainer = document.getElementById('pdfQrHiddenContainer');
+ hiddenContainer.innerHTML = '';
+ new QRCode(hiddenContainer, {
+ text: badgeCode,
+ width: 320,
+ height: 320,
+ colorDark: "#0f172a",
+ colorLight: "#ffffff",
+ correctLevel: QRCode.CorrectLevel.H
+ });
+
+ setTimeout(() => {
+ const qrCanvas = hiddenContainer.querySelector('canvas');
+ const qrImg = hiddenContainer.querySelector('img');
+ let qrDataUrl = '';
+ if (qrCanvas) {
+ qrDataUrl = qrCanvas.toDataURL('image/png');
+ } else if (qrImg && qrImg.src) {
+ qrDataUrl = qrImg.src;
+ }
+
+ const cardX = 20;
+ const cardY = 25;
+ const cardW = 85.6;
+ const cardH = 53.98;
+
+ doc.setDrawColor(148, 163, 184);
+ doc.setLineDashPattern([1.5, 1.5], 0);
+ doc.rect(cardX - 1.5, cardY - 1.5, cardW + 3, cardH + 3);
+ doc.setLineDashPattern([], 0);
+
+ doc.setFillColor(248, 250, 252);
+ doc.setDrawColor(15, 23, 42);
+ doc.setLineWidth(0.4);
+ doc.roundedRect(cardX, cardY, cardW, cardH, 3.2, 3.2, 'FD');
+
+ doc.setFillColor(5, 150, 105);
+ doc.roundedRect(cardX, cardY, cardW, 12.5, 3.2, 3.2, 'F');
+ doc.rect(cardX, cardY + 6.5, cardW, 6, 'F');
+
+ doc.setTextColor(255, 255, 255);
+ doc.setFont('helvetica', 'bold');
+ doc.setFontSize(8.5);
+ doc.text('CARTE CANTINE', cardX + 4, cardY + 5.5);
+
+ doc.setFont('helvetica', 'normal');
+ doc.setFontSize(6.5);
+ doc.text('RESTAURATION SCOLAIRE — ACCÈS SELF', cardX + 4, cardY + 9.8);
+
+ doc.setFillColor(236, 253, 245);
+ doc.roundedRect(cardX + cardW - 18, cardY + 3, 14, 6.2, 1.5, 1.5, 'F');
+ doc.setTextColor(5, 150, 105);
+ doc.setFont('helvetica', 'bold');
+ doc.setFontSize(7.5);
+ doc.text(String(student.classe || 'DP'), cardX + cardW - 11, cardY + 7.2, { align: 'center' });
+
+ doc.setTextColor(15, 23, 42);
+ doc.setFont('helvetica', 'bold');
+ doc.setFontSize(10.5);
+ const nomLines = doc.splitTextToSize((student.nom || '').toUpperCase(), 45);
+ doc.text(nomLines[0] || '', cardX + 4, cardY + 19.5);
+
+ doc.setFont('helvetica', 'normal');
+ doc.setFontSize(9.5);
+ const prenomLines = doc.splitTextToSize(student.prenom || '', 45);
+ doc.text(prenomLines[0] || '', cardX + 4, cardY + 25);
+
+ doc.setFont('helvetica', 'bold');
+ doc.setFontSize(7);
+ doc.setTextColor(5, 150, 105);
+ doc.text('DEMI-PENSIONNAIRE', cardX + 4, cardY + 31);
+
+ doc.setTextColor(71, 85, 105);
+ doc.setFont('helvetica', 'normal');
+ doc.setFontSize(6.8);
+ if (student.badgeCantine && student.badgeCantine.trim() !== '') {
+ doc.text(`N° Badge : ${student.badgeCantine.trim()}`, cardX + 4, cardY + 37);
+ }
+ if (student.badgeRepere && student.badgeRepere.trim() !== '') {
+ doc.text(`Carte Repère : ${student.badgeRepere.trim()}`, cardX + 4, cardY + 41.5);
+ }
+
+ doc.setDrawColor(226, 232, 240);
+ doc.line(cardX + 4, cardY + 45, cardX + 49, cardY + 45);
+ doc.setFontSize(5.5);
+ doc.setTextColor(100, 116, 139);
+ doc.text('Présenter ce QR code au lecteur de la cantine', cardX + 4, cardY + 49.2);
+
+ const qrBoxSize = 31;
+ const qrX = cardX + cardW - qrBoxSize - 3.5;
+ const qrY = cardY + 16.5;
+
+ doc.setFillColor(255, 255, 255);
+ doc.setDrawColor(203, 213, 225);
+ doc.roundedRect(qrX - 1, qrY - 1, qrBoxSize + 2, qrBoxSize + 2, 1.8, 1.8, 'FD');
+
+ if (qrDataUrl) {
+ doc.addImage(qrDataUrl, 'PNG', qrX, qrY, qrBoxSize, qrBoxSize);
+ }
+
+ doc.setFontSize(5.5);
+ doc.setFont('courier', 'bold');
+ doc.setTextColor(51, 65, 85);
+ const shortCode = badgeCode.length > 22 ? badgeCode.substring(0, 22) + '...' : badgeCode;
+ doc.text(shortCode, qrX + qrBoxSize / 2, qrY + qrBoxSize + 3.8, { align: 'center' });
+
+ doc.setFont('helvetica', 'italic');
+ doc.setFontSize(8.5);
+ doc.setTextColor(100, 116, 139);
+ doc.text('Format standard ISO ID-1 (85,6 × 53,98 mm — format carte bancaire). Découper selon les pointillés.', cardX, cardY + cardH + 10);
+
+ const cleanName = `${student.nom}_${student.prenom}`.replace(/[^a-zA-Z0-9_-]/g, '_');
+ doc.save(`Carte_Cantine_${cleanName}.pdf`);
+ }, 80);
  }
 
  function openExportClassModal() {
+ populateClassFilter();
  document.getElementById('exportClassModal').classList.remove('hidden');
+ lucide.createIcons();
  }
 
  function handleExportClassPDF(e) {
@@ -5813,108 +5464,628 @@
  const selectedClass = document.getElementById('exportClassSelect').value;
  const exportType = document.getElementById('exportTypeSelect').value;
 
- const targetStudents = selectedClass === 'ALL' 
- ? students 
+ const targetStudents = selectedClass === 'ALL'
+ ? students
  : students.filter(s => s.classe === selectedClass);
 
  if (targetStudents.length === 0) {
- alert("Aucun élève dans cette sélection.");
- return;
- }
-
- if (exportType === 'unjustified') {
- closeModal('exportClassModal');
- exportUnjustifiedAbsencesPDF(targetStudents, selectedClass === 'ALL' ? 'Toutes les classes' : `Classe ${selectedClass}`);
+ alert("Aucun élève trouvé pour cette sélection.");
  return;
  }
 
  const { jsPDF } = window.jspdf;
  const doc = new jsPDF();
+ const todayStr = new Date().toLocaleDateString('fr-FR');
+ const titleText = selectedClass === 'ALL' ? "RAPPORT GLOBAL - TOUTES LES CLASSES" : `RAPPORT DE CLASSE : ${selectedClass}`;
 
- doc.setFillColor(30, 27, 75);
- doc.rect(0, 0, 210, 28, 'F');
+ if (exportType === 'unjustified') {
+ const sortedStudents = [...targetStudents].sort((a, b) => {
+ const clsCmp = (a.classe || '').localeCompare(b.classe || '', 'fr', { numeric: true });
+ if (clsCmp !== 0) return clsCmp;
+ return (a.nom || '').localeCompare(b.nom || '');
+ });
+ const pagesCreated = renderUnjustifiedAbsencesPagesOnDoc(doc, sortedStudents, selectedClass === 'ALL' ? 'Toutes les classes' : `Classe ${selectedClass}`);
+ if (pagesCreated === 0) {
+ alert("Aucun élève ne possède d'absence avec la mention « Motif non encore connu » dans cette classe.");
+ return;
+ }
+ closeModal('exportClassModal');
+ doc.save(`Sans_Motif_${selectedClass === 'ALL' ? 'Toutes_Classes' : selectedClass.replace(/\s+/g, '_')}.pdf`);
+ return;
+ }
+
+ doc.setFillColor(15, 23, 42);
+ doc.rect(0, 0, 210, 30, 'F');
  doc.setTextColor(255, 255, 255);
  doc.setFontSize(15);
  doc.setFont("helvetica", "bold");
- doc.text(`BILAN VIE SCOLAIRE - ${selectedClass === 'ALL' ? 'TOUTES LES CLASSES' : 'CLASSE ' + selectedClass.toUpperCase()}`, 14, 14);
+ doc.text(titleText, 14, 14);
  doc.setFontSize(9.5);
  doc.setFont("helvetica", "normal");
- doc.text(`Édité le : ${new Date().toLocaleDateString('fr-FR')} | Effectif : ${targetStudents.length} élève(s)`, 14, 22);
+ doc.text(`Exporté le ${todayStr} — Effectif : ${targetStudents.length} élève(s)`, 14, 22);
 
- let currentY = 35;
+ let startY = 38;
 
  if (exportType === 'summary' || exportType === 'both') {
- const summaryRows = targetStudents.map(s => {
+ const summaryData = targetStudents.map(s => {
  const events = s.events || [];
  const retards = events.filter(e => e.type === 'retard').length;
  const absences = events.filter(e => e.type === 'absence').length;
  const retenues = events.filter(e => e.type === 'retenue' || getStatutDetailFromMotif(e.motif) === 'Retenue').reduce((sum, e) => sum + getRetenueHours(e), 0);
  const emploiBloque = events.filter(e => e.type === 'emploi_bloque' || getStatutDetailFromMotif(e.motif) === 'emploi du temps bloqué').length;
  const exclusion = events.filter(e => e.type === 'exclusion' || getStatutDetailFromMotif(e.motif) === 'Exclusion de cours').length;
- const motifNonConnu = getUnjustifiedUnknownReasonAbsences(s).length;
+ const sansMotifCount = countUnjustifiedAbsences(s);
+ const formattedRetenues = Number.isInteger(retenues) ? retenues : retenues.toFixed(1);
 
  return [
- `${(s.nom || '').toUpperCase()} ${s.prenom}`,
+ `${s.nom.toUpperCase()} ${s.prenom}`,
  s.classe,
- s.regime === 'Demi-pensionnaire' ? 'DP' : 'Ext.',
+ s.regime === 'Demi-pensionnaire' ? 'DP' : 'Ext',
  retards,
  absences,
- `${Number.isInteger(retenues) ? retenues : retenues.toFixed(1)}h`,
+ `${formattedRetenues}h`,
  emploiBloque,
  exclusion,
- motifNonConnu,
+ sansMotifCount,
  s.alerteCPE ? 'OUI' : '-'
  ];
  });
 
  doc.autoTable({
- startY: currentY,
- head: [['Élève', 'Classe', 'Rég.', 'Ret.', 'Abs.', 'Colles', 'EDT Blq.', 'Excl.', 'Motif inc.', 'CPE']],
- body: summaryRows,
+ startY: startY,
+ head: [['Élève', 'Classe', 'Rég.', 'Ret.', 'Abs.', 'Retenue', 'EDT Blq', 'Excl.', 'S. Motif', 'CPE']],
+ body: summaryData,
  theme: 'grid',
- headStyles: { fillColor: [79, 70, 229], fontSize: 8.5 },
- styles: { fontSize: 8, cellPadding: 2 },
- columnStyles: {
- 3: { halign: 'center' },
- 4: { halign: 'center' },
- 5: { halign: 'center' },
- 6: { halign: 'center' },
- 7: { halign: 'center' },
- 8: { halign: 'center' },
- 9: { halign: 'center', fontStyle: 'bold' }
- }
+ headStyles: { fillColor: [79, 70, 229], fontSize: 8 },
+ styles: { fontSize: 7.5, cellPadding: 2 }
  });
- currentY = doc.lastAutoTable.finalY + 12;
+
+ startY = doc.lastAutoTable.finalY + 12;
  }
 
  if (exportType === 'details' || exportType === 'both') {
- const detailRows = [];
+ const detailData = [];
  targetStudents.forEach(s => {
  (s.events || []).forEach(ev => {
- const dStr = new Date(extractDateFromText(ev.motif) || ev.date).toLocaleDateString('fr-FR');
- detailRows.push([
- `${(s.nom || '').toUpperCase()} ${s.prenom}`,
+ const dStr = extractDateFromText(ev.motif) || ev.date;
+ const parsedD = new Date(dStr);
+ const fDate = !isNaN(parsedD.getTime()) ? parsedD.toLocaleDateString('fr-FR') : ev.date;
+ detailData.push([
+ `${s.nom.toUpperCase()} ${s.prenom}`,
  s.classe,
- dStr,
+ fDate,
  ev.type.toUpperCase(),
- ev.motif || '-'
+ ev.importDetails || ev.motif || '-'
  ]);
  });
  });
 
+ if (detailData.length > 0) {
+ doc.setFontSize(12);
+ doc.setTextColor(15, 23, 42);
+ doc.setFont("helvetica", "bold");
+ doc.text("Détail des événements enregistrés", 14, startY);
+
  doc.autoTable({
- startY: currentY,
- head: [['Élève', 'Classe', 'Date', 'Type', 'Motif']],
- body: detailRows.length > 0 ? detailRows : [['-', '-', '-', 'Aucun événement', '-']],
+ startY: startY + 4,
+ head: [['Élève', 'Classe', 'Date', 'Événement', 'Motif / Commentaire']],
+ body: detailData,
  theme: 'striped',
- headStyles: { fillColor: [30, 41, 59], fontSize: 8.5 },
- styles: { fontSize: 8 }
+ headStyles: { fillColor: [15, 23, 42], fontSize: 8.5 },
+ styles: { fontSize: 8, cellPadding: 2 }
  });
+ }
  }
 
  closeModal('exportClassModal');
- const pdfBlob = doc.output('blob');
- shareOrDownloadFile(pdfBlob, `Bilan_${selectedClass}_${new Date().toISOString().split('T')[0]}.pdf`, 'application/pdf');
+ doc.save(`Export_${selectedClass === 'ALL' ? 'Toutes_Classes' : selectedClass.replace(/\s+/g, '_')}.pdf`);
+ }
+
+ // =========================================================
+ // 16. IMPORTATIONS EXCEL / CSV / PDF PRONOTE
+ // =========================================================
+ function triggerFileImport() {
+ document.getElementById('fileInput').click();
+ }
+
+ function importDataFile(event) {
+ const file = event.target.files[0];
+ if (!file) return;
+
+ const reader = new FileReader();
+ reader.onload = function(e) {
+ try {
+ const data = new Uint8Array(e.target.result);
+ const workbook = XLSX.read(data, { type: 'array' });
+ const firstSheetName = workbook.SheetNames[0];
+ const worksheet = workbook.Sheets[firstSheetName];
+ const jsonRows = XLSX.utils.sheet_to_json(worksheet, { defval: "" });
+
+ if (jsonRows.length === 0) {
+ alert("Le fichier sélectionné est vide.");
+ return;
+ }
+
+ const findCol = (row, keywords) => {
+ const key = Object.keys(row).find(k => keywords.some(kw => k.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(kw)));
+ return key ? String(row[key]).trim() : "";
+ };
+
+ let addedCount = 0;
+ let updatedCount = 0;
+ let skippedDuplicateCount = 0;
+ const seenInFile = new Set();
+
+ jsonRows.forEach(row => {
+ let nom = findCol(row, ['nom']);
+ let prenom = findCol(row, ['prenom', 'prénom']);
+ 
+ if (!prenom && nom && nom.includes(' ')) {
+ const parts = nom.split(/\s+/);
+ nom = parts[0];
+ prenom = parts.slice(1).join(' ');
+ }
+
+ if (!nom && !prenom) return;
+
+ const classe = findCol(row, ['classe', 'division', 'groupe']) || 'Non classé';
+ const regimeRaw = findCol(row, ['regime', 'régime', 'demi-pension', 'statut']).toLowerCase();
+ const regime = (regimeRaw.includes('demi') || regimeRaw.includes('dp') || regimeRaw.includes('cantine') || regimeRaw.includes('interne')) 
+ ? 'Demi-pensionnaire' 
+ : 'Externe';
+
+ const sortieRaw = findCol(row, ['sortie', 'autorisation']).toLowerCase();
+ const autorisationSortie = (sortieRaw.includes('non') || sortieRaw.includes('interdit') || sortieRaw === '0' || sortieRaw === 'false') 
+ ? 'Non' 
+ : 'Oui';
+
+ const profPrincipal = findCol(row, ['prof', 'principal', 'pp']);
+ const badgeRepere = findCol(row, ['repere', 'repère', 'carte']);
+ const badgeCantine = findCol(row, ['badge', 'cantine', 'numero', 'numéro']);
+
+ const normNom = normalizeNameForMatch(nom);
+ const normPrenom = normalizeNameForMatch(prenom);
+ const fileKey = `${normNom}|${normPrenom}`;
+
+ if (seenInFile.has(fileKey)) {
+ skippedDuplicateCount++;
+ return;
+ }
+ seenInFile.add(fileKey);
+
+ const existing = students.find(s =>
+ normalizeNameForMatch(s.nom) === normNom &&
+ normalizeNameForMatch(s.prenom) === normPrenom
+ );
+
+ if (existing) {
+ let hasChanged = false;
+ if (classe && classe !== 'Non classé' && existing.classe !== classe) {
+ existing.classe = classe;
+ hasChanged = true;
+ }
+ if (regimeRaw && existing.regime !== regime) {
+ existing.regime = regime;
+ hasChanged = true;
+ }
+ if (sortieRaw && existing.autorisationSortie !== autorisationSortie) {
+ existing.autorisationSortie = autorisationSortie;
+ hasChanged = true;
+ }
+ if (profPrincipal && existing.profPrincipal !== profPrincipal) {
+ existing.profPrincipal = profPrincipal;
+ hasChanged = true;
+ }
+ if (badgeRepere && existing.badgeRepere !== badgeRepere) {
+ existing.badgeRepere = badgeRepere;
+ hasChanged = true;
+ }
+ if (badgeCantine && existing.badgeCantine !== badgeCantine) {
+ existing.badgeCantine = badgeCantine;
+ hasChanged = true;
+ }
+ if (hasChanged) {
+ updatedCount++;
+ } else {
+ skippedDuplicateCount++;
+ }
+ } else {
+ students.push({
+ id: generateUUID(),
+ nom: nom.toUpperCase(),
+ prenom: prenom,
+ classe: classe,
+ regime: regime,
+ autorisationSortie: autorisationSortie,
+ alerteCPE: false,
+ docNonRendu: false,
+ profPrincipal: profPrincipal,
+ badgeRepere: badgeRepere,
+ badgeCantine: badgeCantine,
+ events: []
+ });
+ addedCount++;
+ }
+ });
+
+ saveStorage();
+ populateClassFilter();
+ filterStudents();
+ alert(
+ `Importation des élèves terminée :\n` +
+ `• ${addedCount} nouvel(aux) élève(s) ajouté(s)\n` +
+ `• ${updatedCount} élève(s) existant(s) mis à jour (changement de classe / infos)\n` +
+ `• ${skippedDuplicateCount} doublon(s) ignoré(s)`
+ );
+ } catch (err) {
+ alert("Erreur lors de la lecture du fichier Excel/CSV.");
+ console.error(err);
+ }
+ };
+ reader.readAsArrayBuffer(file);
+ event.target.value = '';
+ }
+
+ function triggerAbsenceImport() {
+ document.getElementById('confirmImportPronoteModal').classList.remove('hidden');
+ lucide.createIcons();
+ }
+
+ function confirmAndTriggerAbsenceImport() {
+ closeModal('confirmImportPronoteModal');
+ document.getElementById('absenceFileInput').click();
+ }
+
+ function isCantineMidiEntry(text) {
+ if (!text) return false;
+ const norm = String(text)
+ .toLowerCase()
+ .normalize('NFD')
+ .replace(/[\u0300-\u036f]/g, '')
+ .replace(/\s+/g, ' ')
+ .trim();
+
+ const hasMidi = /\bmidi\b/.test(norm) || /\bmeridien(?:ne)?\b/.test(norm);
+ const hasCantine = /\bcantine\b/.test(norm) || /\brestauration\b/.test(norm) || /\bself\b/.test(norm) || /\bdemi[\s-]?pension\b/.test(norm) || /\brepas\b/.test(norm);
+ const hasMidiTimeSlot = /\b1[12]\s*[:h]\s*\d{2}\s*(?:-|a|au)\s*1[34]\s*[:h]\s*\d{2}\b/.test(norm);
+
+ return (hasCantine && hasMidi) || (hasCantine && hasMidiTimeSlot) || /\babsence(?:s)?\s+(?:a\s+la\s+)?cantine\b/.test(norm);
+ }
+
+ function clearAllPronoteDataBeforeImport() {
+ students.forEach(s => {
+ s.events = [];
+ s.alerteCPE = false;
+ });
+ }
+
+ function matchPronoteStudentInLine(normalizedLineWords) {
+ let bestMatch = null;
+ let bestScore = 0;
+
+ const sortedCandidates = [...students].sort((a, b) => {
+ const lenB = `${b.nom} ${b.prenom}`.length;
+ const lenA = `${a.nom} ${a.prenom}`.length;
+ return lenB - lenA;
+ });
+
+ for (const s of sortedCandidates) {
+ const nNom = normalizeWordsForMatch(s.nom);
+ const nPrenom = normalizeWordsForMatch(s.prenom);
+ if (!nNom || !nPrenom) continue;
+
+ const combo1 = `${nNom} ${nPrenom}`;
+ const combo2 = `${nPrenom} ${nNom}`;
+
+ const regex1 = new RegExp(`(?:^|\\s)${combo1.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:\\s|$)`);
+ const regex2 = new RegExp(`(?:^|\\s)${combo2.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:\\s|$)`);
+
+ if (regex1.test(normalizedLineWords) || regex2.test(normalizedLineWords)) {
+ const score = combo1.length + 10;
+ if (score > bestScore) {
+ bestScore = score;
+ bestMatch = s;
+ }
+ }
+ }
+
+ return bestMatch;
+ }
+
+ function importAbsenceDataFile(event) {
+ const file = event.target.files[0];
+ if (!file) return;
+
+ const ignoreCantineMidi = !!appSettings.ignoreCantineMidiOnPronoteImport;
+ const fileName = file.name.toLowerCase();
+
+ if (fileName.endsWith('.pdf')) {
+ const reader = new FileReader();
+ reader.onload = async function(e) {
+ try {
+ clearAllPronoteDataBeforeImport();
+
+ const typedarray = new Uint8Array(e.target.result);
+ const pdf = await pdfjsLib.getDocument(typedarray).promise;
+ let importedEventsCount = 0;
+ let ignoredCantineMidiCount = 0;
+ let matchedStudentsSet = new Set();
+
+ for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+ const page = await pdf.getPage(pageNum);
+ const textContent = await page.getTextContent();
+ 
+ const linesMap = new Map();
+ textContent.items.forEach(item => {
+ const str = item.str;
+ if (!str || !str.trim()) return;
+ const y = Math.round(item.transform[5] / 4) * 4;
+ if (!linesMap.has(y)) linesMap.set(y, []);
+ linesMap.get(y).push({ x: item.transform[4], text: str });
+ });
+
+ const sortedY = Array.from(linesMap.keys()).sort((a, b) => b - a);
+ const reconstructedLines = sortedY.map(y => {
+ const lineItems = linesMap.get(y).sort((a, b) => a.x - b.x);
+ return lineItems.map(i => i.text).join(' ').replace(/\s+/g, ' ').trim();
+ });
+
+ let currentActiveStudent = null;
+
+ reconstructedLines.forEach(line => {
+ if (!line) return;
+ const normLineWords = normalizeWordsForMatch(line);
+
+ const matchedStudentOnLine = matchPronoteStudentInLine(normLineWords);
+ if (matchedStudentOnLine) {
+ currentActiveStudent = matchedStudentOnLine;
+ }
+
+ if (!currentActiveStudent) return;
+
+ const lower = line.toLowerCase();
+ let eventType = null;
+ let pronoteType = null;
+ let duration = null;
+ let isReglee = false;
+
+ if (lower.includes('exclusion de cours') || lower.includes('exclusion')) {
+ eventType = 'exclusion';
+ pronoteType = 'Exclusion de cours';
+ } else if (lower.includes('emploi du temps bloqué') || lower.includes('emploi du temps bloque') || lower.includes('edt bloqué') || lower.includes('edt bloque')) {
+ eventType = 'emploi_bloque';
+ pronoteType = 'emploi du temps bloqué';
+ } else if (lower.includes('retenue') || lower.includes('colle')) {
+ eventType = 'retenue';
+ pronoteType = 'Retenue';
+ const parsedDur = parseDurationStringToHours(line);
+ duration = parsedDur !== null ? parsedDur : 1;
+ } else if (lower.includes('retard')) {
+ eventType = 'retard';
+ isReglee = lower.includes('justifié') || lower.includes('justifie') || lower.includes('réglé') || lower.includes('regle');
+ if (lower.includes('non justifié') || lower.includes('non justifie') || lower.includes('non réglé') || lower.includes('non regle')) isReglee = false;
+ } else if (lower.includes('absence') || lower.includes('motif non encore connu')) {
+ eventType = 'absence';
+ isReglee = (lower.includes('justifié') || lower.includes('justifie') || lower.includes('réglé') || lower.includes('regle')) && !lower.includes('motif non encore connu');
+ if (lower.includes('non justifié') || lower.includes('non justifie') || lower.includes('non réglé') || lower.includes('non regle') || lower.includes('motif non encore connu')) isReglee = false;
+ } else if (lower.includes('observation') || lower.includes('punition') || lower.includes('sanction') || lower.includes('avertissement') || lower.includes('blâme') || lower.includes('blame')) {
+ eventType = 'observation';
+ pronoteType = 'Observations';
+ }
+
+ if (eventType) {
+ if (ignoreCantineMidi && (eventType === 'absence' || eventType === 'abs_injustifiee') && isCantineMidiEntry(line)) {
+ ignoredCantineMidiCount++;
+ return;
+ }
+
+ const extractedDate = extractDateFromText(line) || new Date().toISOString().slice(0, 16);
+ if (!currentActiveStudent.events) currentActiveStudent.events = [];
+
+ let cleanMotif = line.trim();
+ const fullImportDetail = line.trim();
+
+ const fullNamePattern = new RegExp(`(${currentActiveStudent.nom}\\s+${currentActiveStudent.prenom}|${currentActiveStudent.prenom}\\s+${currentActiveStudent.nom})`, 'i');
+ cleanMotif = cleanMotif.replace(fullNamePattern, '').replace(/^[\s\-:|–]+/, '').trim();
+ if (!cleanMotif) cleanMotif = pronoteType || eventType.toUpperCase();
+
+ const newEv = {
+ id: generateUUID(),
+ type: eventType,
+ date: extractedDate,
+ motif: cleanMotif,
+ importDetails: fullImportDetail
+ };
+
+ if (eventType === 'absence' || eventType === 'retard') {
+ newEv.justified = isReglee ? 'Oui' : 'Non';
+ }
+ if (pronoteType) newEv.pronoteType = pronoteType;
+ if (duration) newEv.duration = duration;
+
+ currentActiveStudent.events.push(newEv);
+ importedEventsCount++;
+ matchedStudentsSet.add(currentActiveStudent.id);
+ }
+ });
+ }
+
+ updateAutoCpeAlerts();
+ saveStorage();
+ filterStudents();
+ updateRecapBadges();
+ renderCurrentRecapView();
+ if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
+ renderBilanView();
+ }
+ if (selectedStudentId) {
+ const st = students.find(s => s.id === selectedStudentId);
+ if (st) {
+ updateDetailCardBadgesAndToggles(st);
+ updateCounters(st);
+ renderHistoryTable(st);
+ }
+ }
+
+ let msg = `Importation PDF PRONOTE terminée !\n• Anciennes données effacées.\n• ${importedEventsCount} événement(s) importé(s) sur ${matchedStudentsSet.size} élève(s).`;
+ if (ignoreCantineMidi && ignoredCantineMidiCount > 0) {
+ msg += `\n• ${ignoredCantineMidiCount} absence(s) cantine « midi » ignorée(s).`;
+ }
+ alert(msg);
+ } catch (err) {
+ alert("Erreur lors de l'analyse du fichier PDF PRONOTE.");
+ console.error(err);
+ }
+ };
+ reader.readAsArrayBuffer(file);
+ } else {
+ const reader = new FileReader();
+ reader.onload = function(e) {
+ try {
+ clearAllPronoteDataBeforeImport();
+
+ const data = new Uint8Array(e.target.result);
+ const workbook = XLSX.read(data, { type: 'array' });
+ const firstSheetName = workbook.SheetNames[0];
+ const worksheet = workbook.Sheets[firstSheetName];
+ const jsonRows = XLSX.utils.sheet_to_json(worksheet, { defval: "" });
+
+ if (jsonRows.length === 0) {
+ alert("Le fichier sélectionné est vide.");
+ return;
+ }
+
+ const findCol = (row, keywords) => {
+ const key = Object.keys(row).find(k => keywords.some(kw => k.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(kw)));
+ return key ? row[key] : "";
+ };
+
+ let importedEventsCount = 0;
+ let ignoredCantineMidiCount = 0;
+ let matchedStudentsSet = new Set();
+
+ jsonRows.forEach(row => {
+ let rawNom = String(findCol(row, ['nom', 'eleve', 'élève'])).trim();
+ let rawPrenom = String(findCol(row, ['prenom', 'prénom'])).trim();
+
+ if (!rawNom && !rawPrenom) return;
+
+ const fullRowText = Object.values(row).map(v => String(v || '')).join(' ');
+ const formattedRowDetail = Object.entries(row)
+ .filter(([k, v]) => v !== undefined && v !== null && String(v).trim() !== '' && !String(k).startsWith('__EMPTY'))
+ .map(([k, v]) => `${String(k).trim()} : ${String(v).trim()}`)
+ .join(' • ');
+
+ let student = null;
+ if (rawNom && rawPrenom) {
+ student = students.find(s =>
+ normalizeNameForMatch(s.nom) === normalizeNameForMatch(rawNom) &&
+ normalizeNameForMatch(s.prenom) === normalizeNameForMatch(rawPrenom)
+ );
+ }
+ if (!student) {
+ student = matchPronoteStudentInLine(normalizeWordsForMatch(`${rawNom} ${rawPrenom} ${fullRowText}`));
+ }
+ if (!student) return;
+
+ const typeRaw = String(findCol(row, ['type', 'nature', 'evenement', 'événement', 'punition', 'sanction', 'categorie'])).toLowerCase();
+ const motifRaw = String(findCol(row, ['motif', 'commentaire', 'raison', 'libelle', 'libellé', 'detail', 'détail'])).trim();
+ const statutRaw = String(findCol(row, ['statut', 'etat', 'état', 'justifie', 'justifié', 'regle', 'réglé'])).toLowerCase();
+ const dureeRaw = findCol(row, ['duree', 'durée', 'heure', 'temps']);
+ const dateRaw = findCol(row, ['date', 'debut', 'début', 'jour', 'creneau', 'créneau']);
+
+ const combined = `${typeRaw} ${motifRaw} ${statutRaw} ${fullRowText}`.toLowerCase();
+
+ let eventType = null;
+ let pronoteType = null;
+ let duration = null;
+ let isReglee = false;
+
+ if (combined.includes('exclusion de cours') || combined.includes('exclusion')) {
+ eventType = 'exclusion';
+ pronoteType = 'Exclusion de cours';
+ } else if (combined.includes('emploi du temps bloqué') || combined.includes('emploi du temps bloque') || combined.includes('edt bloqué') || combined.includes('edt bloque')) {
+ eventType = 'emploi_bloque';
+ pronoteType = 'emploi du temps bloqué';
+ } else if (combined.includes('retenue') || combined.includes('colle')) {
+ eventType = 'retenue';
+ pronoteType = 'Retenue';
+ const parsedDur = parseDurationStringToHours(dureeRaw) ?? parseDurationStringToHours(motifRaw) ?? parseDurationStringToHours(fullRowText);
+ duration = parsedDur !== null ? parsedDur : 1;
+ } else if (combined.includes('retard')) {
+ eventType = 'retard';
+ isReglee = (statutRaw.includes('oui') || statutRaw.includes('justifi') || statutRaw.includes('regl') || statutRaw.includes('régl')) && !statutRaw.includes('non');
+ } else if (combined.includes('absence') || combined.includes('motif non encore connu')) {
+ eventType = 'absence';
+ isReglee = (statutRaw.includes('oui') || statutRaw.includes('justifi') || statutRaw.includes('regl') || statutRaw.includes('régl')) && !statutRaw.includes('non') && !combined.includes('motif non encore connu');
+ } else if (combined.includes('observation') || combined.includes('punition') || combined.includes('sanction') || combined.includes('avertissement') || combined.includes('blâme') || combined.includes('blame')) {
+ eventType = 'observation';
+ pronoteType = typeRaw ? String(findCol(row, ['type', 'nature', 'punition', 'sanction'])).trim() : 'Observations';
+ }
+
+ if (eventType) {
+ if (ignoreCantineMidi && (eventType === 'absence' || eventType === 'abs_injustifiee') && isCantineMidiEntry(`${motifRaw} ${fullRowText}`)) {
+ ignoredCantineMidiCount++;
+ return;
+ }
+
+ const eventDate = formatDateValueToIsoLocal(dateRaw) || extractDateFromText(fullRowText) || new Date().toISOString().slice(0, 16);
+ if (!student.events) student.events = [];
+
+ const fallbackMotif = motifRaw || formattedRowDetail || pronoteType || eventType.toUpperCase();
+ const fullDetail = formattedRowDetail || fallbackMotif;
+
+ const newEv = {
+ id: generateUUID(),
+ type: eventType,
+ date: eventDate,
+ motif: fallbackMotif,
+ importDetails: fullDetail
+ };
+
+ if (eventType === 'absence' || eventType === 'retard') {
+ newEv.justified = isReglee ? 'Oui' : 'Non';
+ }
+ if (pronoteType) newEv.pronoteType = pronoteType;
+ if (duration) newEv.duration = duration;
+
+ student.events.push(newEv);
+ importedEventsCount++;
+ matchedStudentsSet.add(student.id);
+ }
+ });
+
+ updateAutoCpeAlerts();
+ saveStorage();
+ filterStudents();
+ updateRecapBadges();
+ renderCurrentRecapView();
+ if (document.getElementById('pageBilan') && !document.getElementById('pageBilan').classList.contains('hidden')) {
+ renderBilanView();
+ }
+ if (selectedStudentId) {
+ const st = students.find(s => s.id === selectedStudentId);
+ if (st) {
+ updateDetailCardBadgesAndToggles(st);
+ updateCounters(st);
+ renderHistoryTable(st);
+ }
+ }
+
+ let msg = `Importation Excel/CSV PRONOTE terminée !\n• Anciennes données effacées.\n• ${importedEventsCount} événement(s) importé(s) sur ${matchedStudentsSet.size} élève(s).`;
+ if (ignoreCantineMidi && ignoredCantineMidiCount > 0) {
+ msg += `\n• ${ignoredCantineMidiCount} absence(s) cantine « midi » ignorée(s).`;
+ }
+ alert(msg);
+ } catch (err) {
+ alert("Erreur lors de la lecture du fichier Excel/CSV PRONOTE.");
+ console.error(err);
+ }
+ };
+ reader.readAsArrayBuffer(file);
+ }
+
+ event.target.value = '';
  }
  </script>
 </body>
